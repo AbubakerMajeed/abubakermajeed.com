@@ -23,6 +23,18 @@ article{transition:transform .2s ease,box-shadow .2s ease}article:hover{transfor
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}article{transition:none}article:hover{transform:none}}
 button:focus-visible,a:focus-visible,input:focus-visible,section:focus-visible{outline:3px solid #2B4BFF;outline-offset:3px}
 @media (max-width:700px){#headline{min-height:6em!important}}
+.trow{position:relative}
+#tools-row::-webkit-scrollbar{display:none}
+#tools-row>article{min-height:100%}
+.tnav{position:absolute;top:6px;bottom:14px;width:56px;z-index:2;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#fff;opacity:0;transition:opacity .2s}
+.tprev{left:0;border-radius:28px 0 0 28px;background:linear-gradient(90deg,rgba(11,11,15,.78),rgba(11,11,15,0))}
+.tnext{right:0;border-radius:0 28px 28px 0;background:linear-gradient(270deg,rgba(11,11,15,.78),rgba(11,11,15,0))}
+.tnav svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+.trow:hover .tnav,.tnav:focus-visible{opacity:1}
+.tnav:hover svg{transform:scale(1.25)}
+.tnav:focus-visible{outline:3px solid #C6F432;outline-offset:-3px}
+.tnav[hidden]{display:none}
+@media (hover:none){.tnav{opacity:1;width:44px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Abubaker Majeed", "url": "https://abubakermajeed.com/", "email": "mailto:hi@abubakermajeed.com", "jobTitle": "Search, data and AI consultant", "sameAs": ["https://www.linkedin.com/in/mabubakermajeed/"], "knowsAbout": ["Algolia", "Segment", "Mixpanel", "CleverTap", "Sendbird", "NetSuite", "Adyen", "Kotlin Multiplatform", "E-commerce search"]}</script>
 </head>
@@ -137,70 +149,73 @@ button:focus-visible,a:focus-visible,input:focus-visible,section:focus-visible{o
 <h2 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.03em">Tools I know inside out</h2>
 <p style="margin: 0; max-width: 62ch; color: #4A4F5A; font-size: 18px; line-height: 1.5">I've set these up from scratch, wired them into live apps and made sure teams can act on what comes out of them.</p>
 </div>
-<section style="display: flex; flex-wrap: wrap; gap: 16px">
-<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 250px; background: #C6F432; display: flex; flex-direction: column; gap: 10px">
+<div class="trow" id="tools-wrap">
+<button type="button" class="tnav tprev" id="tools-prev" aria-label="Previous tools" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<section id="tools-row" tabindex="0" aria-label="Tools, scrolls sideways" style="display: flex; flex-wrap: nowrap; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: 6px 0 14px; scrollbar-width: none">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #C6F432; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #22260F"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #0B0B0F; display: inline-block; flex: none"></span>Search and discovery</div>
 <h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 34px; line-height: 1; letter-spacing: -0.03em">Algolia</h3>
 <p style="margin: 0; color: #22260F; font-size: 15.5px; line-height: 1.5">My core tool. Fast, relevant search that helps customers find the exact product.</p>
 <ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 15px"><li style="padding: 9px 0; border-top: 1px solid rgba(11,11,15,0.25)">Index setup and relevance tuning</li><li style="padding: 9px 0; border-top: 1px solid rgba(11,11,15,0.25)">InstantSearch, autocomplete and filters</li><li style="padding: 9px 0; border-top: 1px solid rgba(11,11,15,0.25)">Rules, synonyms and merchandising</li><li style="padding: 9px 0; border-top: 1px solid rgba(11,11,15,0.25)">AI search and recommendations</li></ul>
 </article>
-<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 250px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #0A7D5F; display: inline-block; flex: none"></span>Customer data</div>
 <h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 34px; line-height: 1; letter-spacing: -0.03em">Segment</h3>
 <p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Streams customer data in real time and connects it to every tool you use.</p>
 <ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 15px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Data streaming from apps and website</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Data connections to analytics, marketing and warehouse tools</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Reverse ETL and Data Graph from your warehouse</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Customer profiles and identity setup</li></ul>
 </article>
-<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 250px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #6D35E8; display: inline-block; flex: none"></span>Product analysis</div>
 <h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 34px; line-height: 1; letter-spacing: -0.03em">Mixpanel</h3>
 <p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Better product analysis, tied to the numbers the business watches.</p>
 <ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 15px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">GMV (gross merchandise value) and ABV (average basket value) reporting</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Funnels, cohorts and retention</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Dashboards for product and commercial teams</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Event and property setup</li></ul>
 </article>
-<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 250px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #C81E45; display: inline-block; flex: none"></span>Marketing partner</div>
 <h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 34px; line-height: 1; letter-spacing: -0.03em">CleverTap</h3>
 <p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">A partner for your marketing team, with your CRM in better shape.</p>
 <ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 15px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Cleaner customer profiles and segments</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Journeys and campaigns across push, in-app and email</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Audience targeting your marketers can run themselves</li></ul>
 </article>
-<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 250px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #FF6A2B; display: inline-block; flex: none"></span>Customer service partner</div>
 <h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 34px; line-height: 1; letter-spacing: -0.03em">Sendbird</h3>
 <p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">A strategic partner for customer service, with support chat built into your app.</p>
 <ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 15px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Support chat as part of the customer journey</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Chat integration in iOS and Android apps</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Channels, notifications and agent workflows</li></ul>
 </article>
-</section>
-<section style="display: flex; flex-wrap: wrap; gap: 16px">
-<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 1 1 220px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #2B4BFF; display: inline-block; flex: none"></span>ERP and back office</div>
 <h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 26px; line-height: 1; letter-spacing: -0.03em">NetSuite</h3>
 <p style="margin: 0; color: #4A4F5A; font-size: 14.5px; line-height: 1.5">One back office for catalogue and finance.</p>
 <ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 14px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Catalogue management</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Finance management</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Integration with your store and apps</li></ul>
 </article>
-<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 1 1 220px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #0A7D5F; display: inline-block; flex: none"></span>Catalogue management</div>
 <h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 26px; line-height: 1; letter-spacing: -0.03em">Plytix</h3>
 <p style="margin: 0; color: #4A4F5A; font-size: 14.5px; line-height: 1.5">A catalogue management tool. A better catalogue means better visibility.</p>
 <ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 14px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Product details, images and attributes in one place</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Cleaner listings that are easier to find</li></ul>
 </article>
-<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 1 1 220px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #0B0B0F; display: inline-block; flex: none"></span>Payment management</div>
 <h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 26px; line-height: 1; letter-spacing: -0.03em">Adyen</h3>
 <p style="margin: 0; color: #4A4F5A; font-size: 14.5px; line-height: 1.5">Payment management across app, web and in store.</p>
 <ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 14px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">3D Secure (3DS) for safer card payments</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">POS terminals for in-person payments</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Checkout and payment flow integration</li></ul>
 </article>
-<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 1 1 220px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #FF6A2B; display: inline-block; flex: none"></span>Mobile development automation</div>
 <h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 26px; line-height: 1; letter-spacing: -0.03em">Firebase + Fastlane</h3>
 <p style="margin: 0; color: #4A4F5A; font-size: 14.5px; line-height: 1.5">Automates how mobile apps are built, tested and released.</p>
 <ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 14px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Automated builds and releases with Fastlane</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Test builds sent to testers through Firebase</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">UI/UX test-case approval before each release</li></ul>
 </article>
-<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 1 1 220px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #C8A800; display: inline-block; flex: none"></span>AI models for the catalogue</div>
 <h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 26px; line-height: 1; letter-spacing: -0.03em">Hugging Face</h3>
 <p style="margin: 0; color: #4A4F5A; font-size: 14.5px; line-height: 1.5">Open AI models, put to work improving the catalogue behind search.</p>
 <ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 14px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Testing different open models for catalogue updates</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Specific guardrails on what the models may suggest</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Search and discovery suggestions measured by NDCG@10, up to 99%</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Tuned to how shoppers in the GCC search and buy</li></ul>
 </article>
 </section>
+<button type="button" class="tnav tnext" id="tools-next" aria-label="Next tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
 
 <div id="products" style="padding: clamp(36px, 5vw, 64px) 12px 8px; display: flex; flex-direction: column; gap: 12px">
 <h2 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.03em">Built for the love of it</h2>
@@ -448,6 +463,21 @@ drawRow();
 if (mq.addEventListener) mq.addEventListener('change', function () { if (calm()) { auto = false; rowAuto = false; h.style.opacity = 1; drawTopics(); drawRow(); } });
 document.getElementById('yr').textContent = new Date().getFullYear();
 })();
+</script>
+
+<script>
+{
+  const row=document.getElementById('tools-row'), prev=document.getElementById('tools-prev'), next=document.getElementById('tools-next');
+  if(row&&prev&&next){
+    const step=()=>Math.max(row.clientWidth*0.85,300);
+    const upd=()=>{prev.hidden=row.scrollLeft<8; next.hidden=row.scrollLeft+row.clientWidth>=row.scrollWidth-8;};
+    prev.addEventListener('click',()=>row.scrollBy({left:-step(),behavior:'smooth'}));
+    next.addEventListener('click',()=>row.scrollBy({left:step(),behavior:'smooth'}));
+    row.addEventListener('scroll',upd,{passive:true});
+    row.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();next.click()}if(e.key==='ArrowLeft'){e.preventDefault();prev.click()}});
+    addEventListener('resize',upd); upd();
+  }
+}
 </script>
 </body>
 </html>
