@@ -4,410 +4,450 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abubaker Majeed — Search, Data &amp; AI Consultant</title>
-<meta name="claude:search" content="A one-page personal consulting website and portfolio for a product and engineering consultant. It presents services in site search, customer data and analytics, AI implementation and mobile security, with his own app products, client apps, certifications, a working process, an about section and contact buttons. Visitors can type in a live search box in the hero to find services, apps and certifications, with matches highlighted. Sections ease in gently on scroll. Bold charcoal and off-white look with a cream highlight accent, like a freelance consultant landing page.">
-<meta name="description" content="Abubaker Majeed helps businesses grow with Algolia search, Segment, Mixpanel and CleverTap data, Claude AI implementation and mobile app security.">
+<meta name="description" content="Abubaker Majeed is a search, data and AI consultant. He goes deep into e-commerce businesses to fix search, customer data, payments and back-office problems, starting with Algolia search.">
+<link rel="canonical" href="https://abubakermajeed.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abubaker Majeed — Search, Data &amp; AI Consultant">
+<meta property="og:description" content="Abubaker Majeed is a search, data and AI consultant. He goes deep into e-commerce businesses to fix search, customer data, payments and back-office problems, starting with Algolia search.">
+<meta property="og:url" content="https://abubakermajeed.com/">
+<meta name="theme-color" content="#0B0B0F">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
 <style>
-/* Plan: "Highlight" — ink navy on off-white paper, one highlighter colour used the way search marks a match. Deep navy bands open and close the page; hairline grids instead of rounded cards. */
-:root{color-scheme:light;--b:#1b1c1f;--bl:#3a3c42;--bi:#18191c;--paper:#f6f6f2;--paper2:#ecede8;--card:#ffffff;--ink:var(--bi);--mute:color-mix(in srgb,var(--bi) 68%,var(--paper));--line:#d6d8d0;--deep:var(--b);--on-deep:#f3f4ee;--deep-mute:color-mix(in srgb,var(--on-deep) 66%,var(--b));--deep-line:var(--bl);--mark:#f4ead2;--on-mark:#14161c;--btn:var(--bi);--on-btn:#f6f6f2;--hf:"Bricolage Grotesque","Avenir Next","Segoe UI",sans-serif;--bf:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mf:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--paper:color-mix(in srgb,var(--b) 74%,#000);--paper2:color-mix(in srgb,var(--b) 90%,#000);--card:color-mix(in srgb,var(--b) 96%,#fff);--ink:#eef0e9;--mute:color-mix(in srgb,var(--ink) 64%,var(--b));--line:var(--bl);--deep:color-mix(in srgb,var(--b) 94%,#fff);--deep-line:color-mix(in srgb,var(--bl) 88%,#fff);--btn:var(--mark);--on-btn:var(--on-mark)}}
-:root[data-theme=dark]{color-scheme:dark;--paper:color-mix(in srgb,var(--b) 74%,#000);--paper2:color-mix(in srgb,var(--b) 90%,#000);--card:color-mix(in srgb,var(--b) 96%,#fff);--ink:#eef0e9;--mute:color-mix(in srgb,var(--ink) 64%,var(--b));--line:var(--bl);--deep:color-mix(in srgb,var(--b) 94%,#fff);--deep-line:color-mix(in srgb,var(--bl) 88%,#fff);--btn:var(--mark);--on-btn:var(--on-mark)}
-:root[data-base=forest]{--b:#0f2a22;--bl:#2a4d40;--bi:#0f241d}:root[data-base=ocean]{--b:#0a2a36;--bl:#235161;--bi:#0a242e}:root[data-base=plum]{--b:#2a1230;--bl:#4d2c55;--bi:#24112a}:root[data-base=wine]{--b:#33111a;--bl:#5a2a36;--bi:#2b0f17}:root[data-base=charcoal]{--b:#1b1c1f;--bl:#3a3c42;--bi:#18191c}
-:root[data-skin=lime]{--mark:#b9ee4d}:root[data-skin=coral]{--mark:#ff9477}:root[data-skin=sky]{--mark:#72dcff}:root[data-skin=mint]{--mark:#6ee7b7}:root[data-skin=turquoise]{--mark:#3fe0d0}:root[data-skin=pink]{--mark:#ff8fc7}:root[data-skin=lavender]{--mark:#bba6ff}:root[data-skin=tangerine]{--mark:#ff8a1f}:root[data-skin=cream]{--mark:#f4ead2}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--bf);overflow-x:clip}
-h1,h2,h3{font-family:var(--hf);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4.2vw,46px)}h3{font-size:21px;font-weight:600;line-height:1.2;letter-spacing:-.01em}
-p{margin:0}a{color:inherit}
-mark{background:var(--mark);color:var(--on-mark);padding:0 .14em;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
-section{padding:clamp(56px,8vw,100px) 0}
-.lead{color:var(--mute);font-size:18.5px;max-width:60ch}
-.sec-head{display:grid;gap:14px;margin-bottom:clamp(28px,4vw,48px);max-width:780px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--btn);transition:box-shadow .15s,transform .15s}
-.btn.solid{background:var(--btn);color:var(--on-btn)}.btn.ghost{color:var(--ink)}
-.btn:hover{box-shadow:4px 4px 0 var(--mark);transform:translate(-2px,-2px)}
-.rvt{transition:opacity .6s ease,transform .6s ease}.rv{opacity:.25;transform:translateY(18px)}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+body{margin:0}
+html{scroll-behavior:smooth}
+a{color:inherit}a:hover{opacity:.85}
+article{transition:transform .2s ease,box-shadow .2s ease}article:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,11,15,.12)}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}article{transition:none}article:hover{transform:none}}
+button:focus-visible,a:focus-visible,input:focus-visible,section:focus-visible{outline:3px solid #2B4BFF;outline-offset:3px}
+@media (max-width:700px){#headline{min-height:6em!important}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Abubaker Majeed", "url": "https://abubakermajeed.com/", "email": "mailto:hi@abubakermajeed.com", "jobTitle": "Search, data and AI consultant", "sameAs": ["https://www.linkedin.com/in/mabubakermajeed/"], "knowsAbout": ["Algolia", "Segment", "Mixpanel", "CleverTap", "Sendbird", "NetSuite", "Adyen", "Kotlin Multiplatform", "E-commerce search"]}</script>
 </head>
 <body>
+<div style="background: #ECEEF2; color: #0B0B0F; font-family: Inter, system-ui, sans-serif; padding: clamp(12px, 3vw, 40px); box-sizing: border-box">
+<div style="max-width: 1360px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
 
-<style>
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--deep-line);color:var(--on-deep)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
-.logo{font-family:var(--hf);font-size:21px;font-weight:800;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:10px}
-.logo i{width:14px;height:22px;background:var(--mark);border-radius:3px;display:block}
-nav{display:flex;gap:clamp(12px,2.4vw,28px);align-items:center}
-nav a{text-decoration:none;font-weight:500;font-size:15.5px;color:var(--deep-mute)}
-nav a:hover{color:var(--on-deep)}
-nav a.talk{color:var(--on-mark);background:var(--mark);padding:9px 16px;border-radius:9px;font-weight:600}
-@media(max-width:820px){nav a.hide{display:none}}
-</style>
-<header>
-  <div class="wrap">
-    <a class="logo" href="#top"><i></i>Abubaker Majeed</a>
-    <nav aria-label="Main">
-      <a class="hide" href="#services">Services</a>
-      <a class="hide" href="#products">Products</a>
-      <a class="hide" href="#apps">Client work</a>
-      <a class="hide" href="#certs">Certifications</a>
-      <a class="hide" href="#about">About</a>
-      <a class="talk" href="#contact">Let's talk</a>
-    </nav>
-  </div>
+<header style="background: #FFFFFF; border-radius: 999px; padding: 10px 10px 10px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px">
+<a href="#top" aria-label="Abubaker Majeed, home" style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; text-decoration: none; color: #0B0B0F; display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="font-family: 'Space Grotesk', Inter, sans-serif; color: #0B0B0F; display: inline-flex; align-items: center; font-weight: 700; font-size: 25px; line-height: 1; letter-spacing: -0.04em; flex: none">AB<span style="background: #2B4BFF; color: #FFFFFF; padding: 0.06em 0.12em; border-radius: 0.14em; margin-left: 0.04em">M</span></span><span style="display: flex; flex-direction: column; line-height: 1.05">Abubaker Majeed<span style="font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #4A4F5A; margin-top: 3px">Audit. Build. Measure.</span></span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px">
+<a href="#services" style="color: #0B0B0F; text-decoration: none; font-weight: 500; font-size: 15.5px; padding: 12px 6px">Services</a><a href="#products" style="color: #0B0B0F; text-decoration: none; font-weight: 500; font-size: 15.5px; padding: 12px 6px">My apps</a><a href="#work" style="color: #0B0B0F; text-decoration: none; font-weight: 500; font-size: 15.5px; padding: 12px 6px">Client work</a><a href="#certs" style="color: #0B0B0F; text-decoration: none; font-weight: 500; font-size: 15.5px; padding: 12px 6px">Certifications</a><a href="#about" style="color: #0B0B0F; text-decoration: none; font-weight: 500; font-size: 15.5px; padding: 12px 6px">About</a>
+<a href="#contact" style="background: #0B0B0F; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 13px 22px; border-radius: 999px">Let's talk</a>
+</nav>
 </header>
 
-<style>
-.hero{background:var(--deep);color:var(--on-deep);padding:clamp(44px,7vw,88px) 0 clamp(48px,7vw,84px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,64px);align-items:center}
-.kick{font:500 13.5px var(--mf);letter-spacing:.04em;color:var(--mark);text-transform:uppercase}
-.hero h1{font-size:clamp(42px,6.2vw,76px);margin:16px 0 22px}
-.hero h1 mark{background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 0/100% 100%;animation:sweep .7s ease-out both}
-@keyframes sweep{from{background-size:0 100%;color:var(--on-deep)}}
-.hero .lead{color:var(--deep-mute)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero .btn{border-color:var(--on-deep)}
-.hero .btn.solid{background:var(--mark);border-color:var(--mark);color:var(--on-mark)}
-.hero .btn.ghost{color:var(--on-deep)}
-.hero .btn:hover{box-shadow:4px 4px 0 var(--on-deep)}.hero .btn.ghost:hover{box-shadow:4px 4px 0 var(--mark)}
-.stats{display:flex;flex-wrap:wrap;gap:14px clamp(20px,4vw,44px);margin:38px 0 0;padding:22px 0 0;border-top:1px solid var(--deep-line)}
-.stats div{display:grid}
-.stats dt{order:2;color:var(--deep-mute);font-size:14.5px}
-.stats dd{margin:0;font:800 30px/1.1 var(--hf);font-variant-numeric:tabular-nums}
-.finder{background:var(--card);color:var(--ink);border-radius:16px;padding:clamp(16px,2.4vw,24px);box-shadow:10px 10px 0 var(--mark);display:grid;gap:14px}
-.finder label{font:500 12.5px var(--mf);letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
-.qbox{display:flex;align-items:center;gap:10px;border:2px solid var(--ink);border-radius:10px;padding:0 14px;background:var(--paper)}
-.qbox svg{width:20px;height:20px;flex:none;stroke:var(--ink);fill:none;stroke-width:2.4;stroke-linecap:round}
-.qbox input{flex:1;border:0;background:none;color:var(--ink);font:500 18px var(--bf);min-height:52px;outline:0}
-.qbox:focus-within{box-shadow:0 0 0 3px var(--mark)}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips button{font:500 13px var(--mf);min-height:34px;padding:0 11px;border-radius:7px;border:1px solid var(--line);background:none;color:var(--mute);cursor:pointer}
-.chips button:hover{border-color:var(--ink);color:var(--ink)}
-#hits{list-style:none;margin:0;padding:0;display:grid;height:340px;overflow:hidden;align-content:start}
-#hits li{border-top:1px solid var(--line)}
-#hits a{display:grid;gap:2px;padding:11px 2px;text-decoration:none}
-#hits a:hover b{text-decoration:underline;text-decoration-color:var(--mark);text-decoration-thickness:3px;text-underline-offset:4px}
-#hits small{font:500 11.5px var(--mf);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
-#hits b{font-weight:600;font-size:16.5px;line-height:1.3}
-#hits span{color:var(--mute);font-size:14.5px;line-height:1.4}
-#hits b,#hits span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#hits .none{padding:16px 2px;color:var(--mute)}
-#count{font:500 12.5px var(--mf);color:var(--mute)}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.finder{box-shadow:6px 6px 0 var(--mark)}}
-</style>
-<section class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <p class="kick">Search · Customer data · AI · Mobile security</p>
-      <h1>Better <mark>search</mark>, smarter data, practical AI.</h1>
-      <p class="lead">I help businesses turn site search, customer data and AI into measurable growth — from Algolia and Segment to Claude-powered workflows and secure mobile apps.</p>
-      <div class="cta">
-        <a class="btn solid" href="#contact">Let's talk</a>
-        <a class="btn ghost" href="#services">See services</a>
-      </div>
-      <dl class="stats">
-        <div><dt>iOS apps launched</dt><dd>30+</dd></div>
-        <div><dt>building products since</dt><dd>2013</dd></div>
-        <div><dt>certifications</dt><dd id="ncert">7</dd></div>
-      </dl>
-    </div>
-    <div class="finder">
-      <label for="q">Try it: search what I do</label>
-      <div class="qbox">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-        <input id="q" type="search" value="search" autocomplete="off" spellcheck="false" placeholder="e.g. algolia, analytics, claude" aria-controls="hits">
-      </div>
-      <div class="chips" aria-label="Example searches">
-        <button type="button">algolia</button><button type="button">analytics</button><button type="button">claude</button><button type="button">security</button><button type="button">tracing</button>
-      </div>
-      <ul id="hits" aria-live="polite"></ul>
-      <span id="count"></span>
-    </div>
-  </div>
+<section id="top" style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 3 1 600px; background: #0B0B0F; color: #FFFFFF; padding: clamp(26px, 4vw, 56px); display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 540px">
+<div role="group" aria-label="Choose a topic" style="display: flex; flex-wrap: wrap; gap: 8px">
+<span id="topics" style="display: contents"></span>
+<button type="button" id="hl-pause" style="font: 600 14px Inter, sans-serif; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 0; cursor: pointer; background: transparent; color: #B4B8C4; text-decoration: underline; text-underline-offset: 4px">Pause</button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<h1 id="headline" style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-weight: 700; font-size: clamp(38px, 5.4vw, 80px); line-height: 0.98; letter-spacing: -0.04em; min-height: 3.95em; opacity: 1; transition: opacity 0.25s ease">Your shoppers search and leave. I find out why.</h1>
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(22px, 2.4vw, 32px); letter-spacing: -0.02em; color: #C6F432">Search first. Then as deep as the problem goes.</div>
+<p style="margin: 0; max-width: 56ch; color: #B4B8C4; font-size: 19px; line-height: 1.5">AI is only useful once you know the real problem. I go deep into your business to find it, sit with your teams and fix it at the root, starting with search.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="mailto:hi@abubakermajeed.com?subject=Free%2030-minute%20audit%20call" style="background: #C6F432; color: #0B0B0F; text-decoration: none; font-weight: 700; padding: 16px 26px; border-radius: 999px">Book a free 30-minute audit call →</a>
+<a href="#services" style="border: 2px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 14px 24px; border-radius: 999px">See services</a>
+</div>
+</div>
+</div>
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px">
+<div style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 auto; background: #2B4BFF; color: #FFFFFF; display: flex; flex-direction: column; gap: 14px">
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 26px; line-height: 1.05; letter-spacing: -0.02em">What do you need fixed?</h2>
+<div role="group" aria-label="Pick your problem" style="display: flex; flex-direction: column; gap: 8px">
+<span id="problems" style="display: contents"></span>
+</div>
+<div aria-live="polite" style="background: #0B0B0F; border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #C6F432">Where I'd start</div>
+<div style="font-size: 15.5px; line-height: 1.5" id="ans-text">A search audit. I check relevance, autocomplete and filters, then tune them so shoppers find the exact product.</div>
+<div style="font-size: 13.5px; color: #B4B8C4" id="ans-tools">Algolia · Plytix · Hugging Face</div>
+<a id="ans-mail" href="mailto:hi@abubakermajeed.com?subject=Search%20audit" style="align-self: flex-start; margin-top: 4px; background: #C6F432; color: #0B0B0F; text-decoration: none; font-weight: 700; font-size: 15px; padding: 13px 18px; border-radius: 999px">Let's talk about this →</a>
+</div>
+</div>
+<div style="display: flex; gap: 16px">
+<div style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 0; background: #C6F432; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 44px; line-height: 1; letter-spacing: -0.03em">2013</div><div style="font-size: 14.5px; font-weight: 500">building products since</div></div>
+<div style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 0; background: #FFFFFF; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 44px; line-height: 1; letter-spacing: -0.03em">20</div><div style="font-size: 14.5px; font-weight: 500">certifications</div></div>
+</div>
+<div style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); background: #FFFFFF; display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A">Tools I work with</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Algolia</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Segment</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Mixpanel</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">CleverTap</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Sendbird</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">NetSuite</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Plytix</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Adyen</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Firebase</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Fastlane</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Hugging Face</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Kotlin Multiplatform</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Claude AI</span></div>
+</div>
+</div>
 </section>
 
-<style>
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.svc article{background:var(--card);padding:28px 26px 30px;display:grid;gap:12px;align-content:start}
-.svc .ico{width:46px;height:46px;border-radius:10px;background:var(--mark);display:grid;place-items:center}
-.svc .ico svg{width:23px;height:23px;stroke:var(--on-mark);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.svc p{color:var(--mute)}
-.svc ul{list-style:none;margin:4px 0 0;padding:0;font-size:15.5px;display:grid;gap:6px}
-.svc li{padding-left:20px;position:relative}
-.svc li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:3px;background:var(--mark);border-radius:2px}
-</style>
-<section id="services">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>What I can do for your business</h2>
-      <p class="lead">Hands-on help, from first audit to launch and ongoing improvement. I work directly with your product, marketing and engineering teams.</p>
-    </div>
-    <div class="svc" id="svc"></div>
-  </div>
+<div id="services" style="padding: clamp(36px, 5vw, 64px) 12px 8px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.03em">What I can do for your business</h2>
+<p style="margin: 0; max-width: 62ch; color: #4A4F5A; font-size: 18px; line-height: 1.5">I start with search, because that is where lost sales show up first. Then I follow the problem into your data, tools and teams until it is fixed.</p>
+</div>
+<section style="display: flex; flex-wrap: wrap; gap: 16px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 2 1 520px; background: #C6F432; color: #0B0B0F; display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.08; letter-spacing: -0.02em">Algolia search &amp; discovery</h3>
+<p style="margin: 0; color: #22260F; font-size: 16.5px; line-height: 1.5">Fast, relevant search that helps customers find the exact product — and buy it.</p>
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; font-size: 15.5px"><li style="padding: 10px 0; border-top: 1px solid rgba(11,11,15,0.25)">Search audit and relevance tuning</li><li style="padding: 10px 0; border-top: 1px solid rgba(11,11,15,0.25)">InstantSearch, autocomplete and filters</li><li style="padding: 10px 0; border-top: 1px solid rgba(11,11,15,0.25)">AI search, recommendations and merchandising</li></ul>
+</div>
+<div style="flex: 1 1 260px; background: #0B0B0F; color: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 10px; min-height: 250px; box-sizing: border-box">
+<label for="demo-q" style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C6F432">Try it: search this page</label>
+<input id="demo-q" type="search" value="search" autocomplete="off" placeholder="e.g. claude, tracing, security" style="font: 500 17px Inter, sans-serif; min-height: 46px; padding: 0 14px; border-radius: 12px; border: 2px solid #C6F432; background: #FFFFFF; color: #0B0B0F; width: 100%; box-sizing: border-box">
+<div id="hits" style="display: contents"></div>
+<div id="nohits" hidden><div style="color: #B4B8C4; font-size: 15px; border-top: 1px solid #2B2D36; padding-top: 10px">No match. Try algolia, claude or security.</div></div>
+</div>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 300px; background: #FFFFFF; color: #0B0B0F; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 24px; line-height: 1.08; letter-spacing: -0.02em">Customer data &amp; analytics</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 16.5px; line-height: 1.5">Clean, trustworthy tracking so every team works from the same numbers.</p>
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; font-size: 15.5px"><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">Segment setup and event design</li><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">Mixpanel funnels, cohorts and dashboards</li><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">CleverTap journeys and engagement campaigns</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 300px; background: #0B0B0F; color: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 24px; line-height: 1.08; letter-spacing: -0.02em">Claude AI &amp; forward deployed engineering</h3>
+<p style="margin: 0; color: #B4B8C4; font-size: 16.5px; line-height: 1.5">I embed with your team to put Claude to work on real business problems.</p>
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; font-size: 15.5px"><li style="padding: 10px 0; border-top: 1px solid #2B2D36">Use-case discovery and quick prototypes</li><li style="padding: 10px 0; border-top: 1px solid #2B2D36">AI assistants, agents and workflow automation</li><li style="padding: 10px 0; border-top: 1px solid #2B2D36">Rollout, training and safe-use guidelines</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 300px; background: #FFFFFF; color: #0B0B0F; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 24px; line-height: 1.08; letter-spacing: -0.02em">Mobile app security</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 16.5px; line-height: 1.5">Practical security reviews for iOS and Android apps before they become a problem.</p>
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; font-size: 15.5px"><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">App and API security review</li><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">Secure login, data storage and payments flows</li><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">Clear fix list prioritised by risk</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 300px; background: #FFFFFF; color: #0B0B0F; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 24px; line-height: 1.08; letter-spacing: -0.02em">Integrations</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 16.5px; line-height: 1.5">Connect your store, apps and back office so data flows without manual work.</p>
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; font-size: 15.5px"><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">ERP and back-office integration</li><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">Chat and messaging (Sendbird)</li><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">Third-party API and webhook setup</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 2 1 520px; background: #2B4BFF; color: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.08; letter-spacing: -0.02em">Technical product leadership on demand</h3>
+<p style="margin: 0; color: #FFFFFF; font-size: 16.5px; line-height: 1.5">I join your tech team as a technical product manager and forward deployed engineer, giving direction and hands-on delivery.</p>
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; font-size: 15.5px"><li style="padding: 10px 0; border-top: 1px solid rgba(255,255,255,0.3)">Technical product manager: roadmaps and priorities tied to business metrics</li><li style="padding: 10px 0; border-top: 1px solid rgba(255,255,255,0.3)">Forward deployed engineer: hands-on building inside your team</li><li style="padding: 10px 0; border-top: 1px solid rgba(255,255,255,0.3)">Linking engineering with ops, marketing and commercial teams</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 300px; background: #FFFFFF; color: #0B0B0F; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 24px; line-height: 1.08; letter-spacing: -0.02em">Mobile architecture with Kotlin Multiplatform</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 16.5px; line-height: 1.5">Structure support for teams that share code between their iOS and Android apps.</p>
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; font-size: 15.5px"><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">Deciding what to share and what stays native</li><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">Project and module structure for KMP</li><li style="padding: 10px 0; border-top: 1px solid #E1E4EA">Supporting your iOS and Android developers through the move</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 2 1 520px; background: #0B0B0F; color: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 24px; line-height: 1.08; letter-spacing: -0.02em">AI-driven development</h3>
+<p style="margin: 0; color: #B4B8C4; font-size: 16.5px; line-height: 1.5">I set up AI inside your delivery process, so product and tech work hand in hand and features ship as specified.</p>
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; font-size: 15.5px"><li style="padding: 10px 0; border-top: 1px solid #2B2D36">Project memory, so the AI knows your product, code and rules</li><li style="padding: 10px 0; border-top: 1px solid #2B2D36">Reusable skills for the tasks your team repeats</li><li style="padding: 10px 0; border-top: 1px solid #2B2D36">Product and tech working from one brief, for accurate feature delivery</li></ul>
+</article>
 </section>
 
-<style>
-#products{background:var(--paper2)}
-.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
-.prod{transition:transform .2s,box-shadow .2s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 24px;display:grid;gap:8px;align-content:start}
-.prod:hover,.app:hover{transform:translateY(-4px);box-shadow:6px 6px 0 var(--mark)}
-.prod img,.prod .tile{width:76px;height:76px;border-radius:18px;margin-bottom:8px;display:block}
-.prod .tile{background:var(--b);color:#f3f4ee;display:grid;place-items:center;font:800 24px/1 var(--hf);letter-spacing:-.03em}
-.prod small{font:500 12.5px var(--mf);letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
-.prod p{color:var(--mute);font-size:15.5px}
-.prod em{font:500 12.5px var(--mf);font-style:normal;margin-top:6px}
-.prod a{font-weight:600;margin-top:4px;text-decoration-color:var(--mark);text-decoration-thickness:3px;text-underline-offset:4px}
-</style>
-<section id="products">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Products I build and run myself</h2>
-      <p class="lead">My own apps, taken from the first idea through design, development, release and updates.</p>
-    </div>
-    <div class="prods" id="prodlist"></div>
-  </div>
+<div id="tools" style="padding: clamp(36px, 5vw, 64px) 12px 8px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.03em">Tools I know inside out</h2>
+<p style="margin: 0; max-width: 62ch; color: #4A4F5A; font-size: 18px; line-height: 1.5">I've set these up from scratch, wired them into live apps and made sure teams can act on what comes out of them.</p>
+</div>
+<section style="display: flex; flex-wrap: wrap; gap: 16px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 250px; background: #C6F432; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #22260F"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #0B0B0F; display: inline-block; flex: none"></span>Search and discovery</div>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 34px; line-height: 1; letter-spacing: -0.03em">Algolia</h3>
+<p style="margin: 0; color: #22260F; font-size: 15.5px; line-height: 1.5">My core tool. Fast, relevant search that helps customers find the exact product.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 15px"><li style="padding: 9px 0; border-top: 1px solid rgba(11,11,15,0.25)">Index setup and relevance tuning</li><li style="padding: 9px 0; border-top: 1px solid rgba(11,11,15,0.25)">InstantSearch, autocomplete and filters</li><li style="padding: 9px 0; border-top: 1px solid rgba(11,11,15,0.25)">Rules, synonyms and merchandising</li><li style="padding: 9px 0; border-top: 1px solid rgba(11,11,15,0.25)">AI search and recommendations</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 250px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #0A7D5F; display: inline-block; flex: none"></span>Customer data</div>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 34px; line-height: 1; letter-spacing: -0.03em">Segment</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Streams customer data in real time and connects it to every tool you use.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 15px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Data streaming from apps and website</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Data connections to analytics, marketing and warehouse tools</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Reverse ETL and Data Graph from your warehouse</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Customer profiles and identity setup</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 250px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #6D35E8; display: inline-block; flex: none"></span>Product analysis</div>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 34px; line-height: 1; letter-spacing: -0.03em">Mixpanel</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Better product analysis, tied to the numbers the business watches.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 15px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">GMV (gross merchandise value) and ABV (average basket value) reporting</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Funnels, cohorts and retention</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Dashboards for product and commercial teams</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Event and property setup</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 250px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #C81E45; display: inline-block; flex: none"></span>Marketing partner</div>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 34px; line-height: 1; letter-spacing: -0.03em">CleverTap</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">A partner for your marketing team, with your CRM in better shape.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 15px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Cleaner customer profiles and segments</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Journeys and campaigns across push, in-app and email</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Audience targeting your marketers can run themselves</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 250px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #FF6A2B; display: inline-block; flex: none"></span>Customer service partner</div>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 34px; line-height: 1; letter-spacing: -0.03em">Sendbird</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">A strategic partner for customer service, with support chat built into your app.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 15px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Support chat as part of the customer journey</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Chat integration in iOS and Android apps</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Channels, notifications and agent workflows</li></ul>
+</article>
+</section>
+<section style="display: flex; flex-wrap: wrap; gap: 16px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 1 1 220px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #2B4BFF; display: inline-block; flex: none"></span>ERP and back office</div>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 26px; line-height: 1; letter-spacing: -0.03em">NetSuite</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 14.5px; line-height: 1.5">One back office for catalogue and finance.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 14px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Catalogue management</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Finance management</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Integration with your store and apps</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 1 1 220px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #0A7D5F; display: inline-block; flex: none"></span>Catalogue management</div>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 26px; line-height: 1; letter-spacing: -0.03em">Plytix</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 14.5px; line-height: 1.5">A catalogue management tool. A better catalogue means better visibility.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 14px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Product details, images and attributes in one place</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Cleaner listings that are easier to find</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 1 1 220px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #0B0B0F; display: inline-block; flex: none"></span>Payment management</div>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 26px; line-height: 1; letter-spacing: -0.03em">Adyen</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 14.5px; line-height: 1.5">Payment management across app, web and in store.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 14px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">3D Secure (3DS) for safer card payments</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">POS terminals for in-person payments</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Checkout and payment flow integration</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 1 1 220px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #FF6A2B; display: inline-block; flex: none"></span>Mobile development automation</div>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 26px; line-height: 1; letter-spacing: -0.03em">Firebase + Fastlane</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 14.5px; line-height: 1.5">Automates how mobile apps are built, tested and released.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 14px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Automated builds and releases with Fastlane</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Test builds sent to testers through Firebase</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">UI/UX test-case approval before each release</li></ul>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); flex: 1 1 220px; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 50%; background: #C8A800; display: inline-block; flex: none"></span>AI models for the catalogue</div>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 26px; line-height: 1; letter-spacing: -0.03em">Hugging Face</h3>
+<p style="margin: 0; color: #4A4F5A; font-size: 14.5px; line-height: 1.5">Open AI models, put to work improving the catalogue behind search.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; font-size: 14px"><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Testing different open models for catalogue updates</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Specific guardrails on what the models may suggest</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Search and discovery suggestions measured by NDCG@10, up to 99%</li><li style="padding: 9px 0; border-top: 1px solid #E1E4EA">Tuned to how shoppers in the GCC search and buy</li></ul>
+</article>
 </section>
 
-<style>
-.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
-.app{transition:transform .2s,box-shadow .2s;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--ink);border-radius:4px 4px 14px 14px;padding:22px 22px 26px;display:grid;gap:8px;align-content:start}
-.app .tile{font:800 30px/1 var(--hf);letter-spacing:-.03em;margin-bottom:6px}
-.app small{font:500 12.5px var(--mf);letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
-.app p{color:var(--mute);font-size:15.5px}
-.more{margin-top:24px;color:var(--mute);max-width:80ch}
-.more b{color:var(--ink)}
-</style>
-<section id="apps">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Apps I've built and led</h2>
-      <p class="lead">More than 30 iOS apps launched on the App Store since 2013 — from grocery delivery and ride-hailing to fitness and workplace tools.</p>
-    </div>
-    <div class="apps" id="applist"></div>
-    <p class="more"><b>Also:</b> heyfit, Fit Chick Meal Plan &amp; Recipe Sharer, Crams, TrocaStory, Get Keep In Touch, Raksamittari PRO Työmaa and a Raspberry Pi home-automation project.</p>
-  </div>
+<div id="products" style="padding: clamp(36px, 5vw, 64px) 12px 8px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.03em">Built for the love of it</h2>
+<p style="margin: 0; max-width: 62ch; color: #4A4F5A; font-size: 18px; line-height: 1.5">Outside client work, I make my own apps because I enjoy building. Each one is mine from the first idea through design, development, release and updates.</p>
+<button type="button" id="apps-pause" style="align-self: flex-start; font: 600 14px Inter, sans-serif; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1.5px solid #0B0B0F; background: transparent; color: #0B0B0F; cursor: pointer">Pause scrolling</button>
+</div>
+<section id="apps-row" tabindex="0" aria-label="My apps, scrolls sideways" style="display: flex; flex-wrap: nowrap; gap: 16px; overflow-x: auto; scroll-snap-type: x proximity; padding: 6px 0 14px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px">
+<img loading="lazy" width="76" height="76" src="icons/hardware.png" alt="Hardware++ app icon" style="width: 76px; height: 76px; border-radius: 18px; display: block">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 8px 0 0; font-size: 23px; letter-spacing: -0.02em">Hardware++</h3>
+<div style="font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A; font-weight: 600">Hardware diagnostics</div>
+<p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Tests the touchscreen, battery, cameras, speakers, microphone, sensors and more, then gives the device a health score.</p>
+<div style="margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px"><span style="font-size: 13.5px; font-weight: 600">iPhone · iPad</span><a target="_blank" rel="noopener" href="https://apps.apple.com/us/app/hardware/id6775846992" style="font-size: 14.5px; font-weight: 700; color: #0B0B0F; text-decoration: underline; text-decoration-color: #2B4BFF; text-decoration-thickness: 3px; text-underline-offset: 4px; padding: 12px 0">View on the App Store</a></div>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px">
+<img loading="lazy" width="76" height="76" src="icons/hardwaremac.png" alt="Device Hardware Pro app icon" style="width: 76px; height: 76px; border-radius: 18px; display: block">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 8px 0 0; font-size: 23px; letter-spacing: -0.02em">Device Hardware Pro</h3>
+<div style="font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A; font-weight: 600">Hardware diagnostics for Mac</div>
+<p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Checks a Mac’s battery, cameras, speakers, keyboard, trackpad, storage and network speed, then gives an overall health score.</p>
+<div style="margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px"><span style="font-size: 13.5px; font-weight: 600">Mac</span><a target="_blank" rel="noopener" href="https://apps.apple.com/us/app/device-hardware-pro/id6778990868" style="font-size: 14.5px; font-weight: 700; color: #0B0B0F; text-decoration: underline; text-decoration-color: #2B4BFF; text-decoration-thickness: 3px; text-underline-offset: 4px; padding: 12px 0">View on the App Store</a></div>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px">
+<img loading="lazy" width="76" height="76" src="icons/airmesh.png" alt="AirMesh app icon" style="width: 76px; height: 76px; border-radius: 18px; display: block">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 8px 0 0; font-size: 23px; letter-spacing: -0.02em">AirMesh</h3>
+<div style="font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A; font-weight: 600">Share files, music and voice</div>
+<p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Nearby Apple devices send files, share music and talk to each other over Wi-Fi, with no internet, server or cables.</p>
+<div style="margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px"><span style="font-size: 13.5px; font-weight: 600">iPhone · iPad · Mac</span><a target="_blank" rel="noopener" href="https://apps.apple.com/us/app/airmesh/id1440418791" style="font-size: 14.5px; font-weight: 700; color: #0B0B0F; text-decoration: underline; text-decoration-color: #2B4BFF; text-decoration-thickness: 3px; text-underline-offset: 4px; padding: 12px 0">View on the App Store</a></div>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px">
+<img loading="lazy" width="76" height="76" src="icons/avatar.png" alt="Avatar Studio app icon" style="width: 76px; height: 76px; border-radius: 18px; display: block">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 8px 0 0; font-size: 23px; letter-spacing: -0.02em">Avatar Studio: Talking Photo</h3>
+<div style="font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A; font-weight: 600">Voice to talking avatar video</div>
+<p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Turns a voice recording into a talking cartoon avatar, or makes your own selfie speak. Runs entirely on the device.</p>
+<div style="margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px"><span style="font-size: 13.5px; font-weight: 600">iPhone · iPad</span><a target="_blank" rel="noopener" href="https://apps.apple.com/us/app/avatar-studio-talking-photo/id6785660952" style="font-size: 14.5px; font-weight: 700; color: #0B0B0F; text-decoration: underline; text-decoration-color: #2B4BFF; text-decoration-thickness: 3px; text-underline-offset: 4px; padding: 12px 0">View on the App Store</a></div>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px">
+<img loading="lazy" width="76" height="76" src="icons/abc.png" alt="Trace and Learn ABC app icon" style="width: 76px; height: 76px; border-radius: 18px; display: block">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 8px 0 0; font-size: 23px; letter-spacing: -0.02em">Trace &amp; Learn ABC</h3>
+<div style="font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A; font-weight: 600">Trace letters, learn ABCs</div>
+<p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Children aged 3 to 6 learn to write all 26 letters, upper and lower case, by following guided strokes with letter-name audio.</p>
+<div style="margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px"><span style="font-size: 13.5px; font-weight: 600">iPhone · iPad</span><a target="_blank" rel="noopener" href="https://apps.apple.com/us/app/trace-learn-abc/id6779331845" style="font-size: 14.5px; font-weight: 700; color: #0B0B0F; text-decoration: underline; text-decoration-color: #2B4BFF; text-decoration-thickness: 3px; text-underline-offset: 4px; padding: 12px 0">View on the App Store</a></div>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px">
+<img loading="lazy" width="76" height="76" src="icons/number.png" alt="Trace and Learn Numbers app icon" style="width: 76px; height: 76px; border-radius: 18px; display: block">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 8px 0 0; font-size: 23px; letter-spacing: -0.02em">Trace and Learn Numbers</h3>
+<div style="font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A; font-weight: 600">Trace and learn numbers 1–1000</div>
+<p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Children aged 2 to 6 trace numbers with a finger, hear each one read aloud and earn stars. Works offline.</p>
+<div style="margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px"><span style="font-size: 13.5px; font-weight: 600">iPhone · iPad</span><a target="_blank" rel="noopener" href="https://apps.apple.com/us/app/trace-and-learn-numbers/id6779409899" style="font-size: 14.5px; font-weight: 700; color: #0B0B0F; text-decoration: underline; text-decoration-color: #2B4BFF; text-decoration-thickness: 3px; text-underline-offset: 4px; padding: 12px 0">View on the App Store</a></div>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 0 0 300px; scroll-snap-align: start; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px">
+<img loading="lazy" width="76" height="76" src="icons/shape.png" alt="Trace and Learn Shapes app icon" style="width: 76px; height: 76px; border-radius: 18px; display: block">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 8px 0 0; font-size: 23px; letter-spacing: -0.02em">Trace and Learn Shapes</h3>
+<div style="font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A; font-weight: 600">Trace, colour and create shapes</div>
+<p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Children aged 2 to 6 trace 13 shapes, colour them with paint, crayon and glitter brushes, and play a matching game.</p>
+<div style="margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px"><span style="font-size: 13.5px; font-weight: 600">iPhone · iPad</span><a target="_blank" rel="noopener" href="https://apps.apple.com/us/app/trace-and-learn-shapes/id6779743275" style="font-size: 14.5px; font-weight: 700; color: #0B0B0F; text-decoration: underline; text-decoration-color: #2B4BFF; text-decoration-thickness: 3px; text-underline-offset: 4px; padding: 12px 0">View on the App Store</a></div>
+</article>
 </section>
 
-<style>
-#certs{background:var(--paper2)}
-.certs{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
-.certs li{display:grid;grid-template-columns:minmax(0,1fr) 160px 60px;gap:6px 20px;align-items:baseline;padding:16px 4px;border-bottom:1px solid var(--line)}
-.certs b{font-weight:600;font-size:17.5px;line-height:1.35}
-.certs span{color:var(--mute)}
-.certs time{font:500 14.5px var(--mf);font-variant-numeric:tabular-nums;text-align:right}
-@media(max-width:640px){.certs li{grid-template-columns:minmax(0,1fr) auto}.certs b{grid-column:1/-1}.certs time{text-align:right}}
-</style>
-<section id="certs">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Certifications</h2>
-      <p class="lead">Ongoing learning in AI, product analytics and search.</p>
-    </div>
-    <ul class="certs" id="certlist"></ul>
-  </div>
+<div id="work" style="padding: clamp(36px, 5vw, 64px) 12px 8px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.03em">Apps I've built and led</h2>
+<p style="margin: 0; max-width: 62ch; color: #4A4F5A; font-size: 18px; line-height: 1.5">More than 30 iOS apps launched on the App Store since 2013 — from grocery delivery and ride-hailing to fitness and workplace tools.</p>
+</div>
+<section style="display: flex; flex-wrap: wrap; gap: 16px">
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 2 1 520px; background: #6D35E8; color: #FFFFFF; display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 280px">
+<div style="font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Online grocery delivery, UAE · formerly elGrocer</div>
+<div style="display: flex; flex-direction: column; gap: 12px"><h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(32px, 4vw, 56px); line-height: 1; letter-spacing: -0.03em">Smiles Grocery</h3><p style="margin: 0; max-width: 58ch; font-size: 17px; line-height: 1.5">Consultant Technical Product Manager — search, analytics and customer engagement for a large grocery delivery platform.</p><div style="display: flex; flex-wrap: wrap; gap: 0 24px"><a target="_blank" rel="noopener" href="https://apps.apple.com/us/app/elgrocer-uae-grocery-delivery/id1040399641" style="color: #FFFFFF; font-weight: 700; font-size: 14.5px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; padding: 12px 0">elGrocer on the App Store</a><a target="_blank" rel="noopener" href="https://apps.apple.com/us/app/smiles-food-groceries-more/id1225034537" style="color: #FFFFFF; font-weight: 700; font-size: 14.5px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; padding: 12px 0">Smiles on the App Store (grocery section)</a></div></div>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 300px; background: #FFFFFF; display: flex; flex-direction: column; justify-content: space-between; gap: 20px">
+<div style="font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A">Ride-hailing driver app</div>
+<div style="display: flex; flex-direction: column; gap: 10px"><h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 30px; letter-spacing: -0.02em">Drive Safr</h3><p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">iOS driver app for the Safr ride service: accept ride requests, view trip details and keep tracking reliable in the background.</p></div>
+</article>
+<article style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 1 1 300px; background: #FFFFFF; display: flex; flex-direction: column; justify-content: space-between; gap: 20px">
+<div style="font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4F5A">Workplace time-off app</div>
+<div style="display: flex; flex-direction: column; gap: 10px"><h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 30px; letter-spacing: -0.02em">CommonOffice</h3><p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">Book vacation and sick leave, track request status, see the team calendar and find co-workers from your phone.</p></div>
+</article>
+</section>
+<p style="margin: 0; padding: 4px 12px; max-width: 90ch; color: #4A4F5A; font-size: 15.5px; line-height: 1.5"><b style="color: #0B0B0F">Also:</b> heyfit, Fit Chick Meal Plan &amp; Recipe Sharer, Crams, TrocaStory, Get Keep In Touch, Raksamittari PRO Työmaa and a Raspberry Pi home-automation project.</p>
+
+<section style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: clamp(36px, 5vw, 64px)">
+<div id="certs" style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 3 1 560px; background: #0B0B0F; color: #FFFFFF; display: flex; flex-direction: column; gap: 14px">
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.03em">Certifications</h2>
+<p style="margin: 0; color: #B4B8C4; font-size: 18px">Ongoing learning in AI, product analytics and search.</p>
+<ul style="list-style: none; margin: 10px 0 0; padding: 0">
+<li style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid #2B2D36"><span style="flex: 1 1 300px; font-weight: 600; font-size: 16.5px">Claude Academy: AI Fluency — Framework &amp; Foundations</span><span style="color: #B4B8C4; font-size: 15px">Anthropic</span><span style="font-variant-numeric: tabular-nums; font-size: 15px; color: #C6F432">2026</span></li>
+<li style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid #2B2D36"><span style="flex: 1 1 300px; font-weight: 600; font-size: 16.5px">Artificial Intelligence Micro-Certification (AIC)</span><span style="color: #B4B8C4; font-size: 15px">Product School</span><span style="font-variant-numeric: tabular-nums; font-size: 15px; color: #C6F432">2025</span></li>
+<li style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid #2B2D36"><span style="flex: 1 1 300px; font-weight: 600; font-size: 16.5px">Product Analytics Micro-Certification (PAC)</span><span style="color: #B4B8C4; font-size: 15px">Product School</span><span style="font-variant-numeric: tabular-nums; font-size: 15px; color: #C6F432">2025</span></li>
+<li style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid #2B2D36"><span style="flex: 1 1 300px; font-weight: 600; font-size: 16.5px">Product Experimentation Micro-Certification (PEC)</span><span style="color: #B4B8C4; font-size: 15px">Product School</span><span style="font-variant-numeric: tabular-nums; font-size: 15px; color: #C6F432">2025</span></li>
+<li style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid #2B2D36"><span style="flex: 1 1 300px; font-weight: 600; font-size: 16.5px">Algolia Certified Business User (ACBU)</span><span style="color: #B4B8C4; font-size: 15px">Algolia</span><span style="font-variant-numeric: tabular-nums; font-size: 15px; color: #C6F432">2024</span></li>
+<li style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid #2B2D36"><span style="flex: 1 1 300px; font-weight: 600; font-size: 16.5px">Algolia Search Engineering Basics (ASEB)</span><span style="color: #B4B8C4; font-size: 15px">Algolia</span><span style="font-variant-numeric: tabular-nums; font-size: 15px; color: #C6F432">2024</span></li>
+<li style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid #2B2D36"><span style="flex: 1 1 300px; font-weight: 600; font-size: 16.5px">MCITP</span><span style="color: #B4B8C4; font-size: 15px">Microsoft</span><span style="font-variant-numeric: tabular-nums; font-size: 15px; color: #C6F432">2012</span></li>
+<li style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid #2B2D36"><span style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 600; font-size: 16.5px">Mixpanel certifications</span><span style="color: #B4B8C4; font-size: 14.5px; line-height: 1.45">Fundamentals Certification · Data Setup &amp; Governance · Analyze &amp; Measure · Test &amp; Ship · Acquire &amp; Grow</span></span><span style="color: #B4B8C4; font-size: 15px">Mixpanel</span></li>
+<li style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid #2B2D36"><span style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 600; font-size: 16.5px">Segment certifications</span><span style="color: #B4B8C4; font-size: 14.5px; line-height: 1.45">Implementation Certification · Certified Marketer Exam, covering customer behaviour prediction, real-time personalisation, trait activation and journey building</span></span><span style="color: #B4B8C4; font-size: 15px">Segment</span></li>
+<li style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid #2B2D36"><span style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 600; font-size: 16.5px">CleverTap certifications</span><span style="color: #B4B8C4; font-size: 14.5px; line-height: 1.45">Mobile Engagement · Behavioural Analytics · CleverTap Journeys · Audience Segmentation (Advanced) · CleverTap Reminders · Product Experiments</span></span><span style="color: #B4B8C4; font-size: 15px">CleverTap</span></li>
+<li style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; padding: 14px 0; border-top: 1px solid #2B2D36"><span style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 600; font-size: 16.5px">Adyen Academy courses</span><span style="color: #B4B8C4; font-size: 14.5px; line-height: 1.45">Customer Area · In-person payments · Risk · Finance</span></span><span style="color: #B4B8C4; font-size: 15px">Adyen</span></li>
+</ul>
+</div>
+<div style="flex: 2 1 380px; display: flex; flex-direction: column; gap: 16px">
+<div style="padding: 8px 12px; display: flex; flex-direction: column; gap: 10px"><h2 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(30px, 3.6vw, 46px); line-height: 1; letter-spacing: -0.03em">How we work together</h2><p style="margin: 0; color: #4A4F5A; font-size: 17px; line-height: 1.5">A simple, three-step approach that keeps every engagement focused on results you can measure.</p></div>
+<div style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); background: #FFFFFF; display: flex; gap: 20px; align-items: flex-start">
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 56px; line-height: 0.9; font-weight: 700; color: #2B4BFF">1</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 24px">Audit</h3><p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">I review your current search, data tracking, AI opportunities or app security, and show you where the quick wins and biggest gaps are.</p></div>
+</div>
+<div style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); background: #FFFFFF; display: flex; gap: 20px; align-items: flex-start">
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 56px; line-height: 0.9; font-weight: 700; color: #2B4BFF">2</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 24px">Build</h3><p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">I implement the fix — new search experience, clean event tracking, an AI workflow or security hardening — working alongside your team.</p></div>
+</div>
+<div style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); background: #FFFFFF; display: flex; gap: 20px; align-items: flex-start">
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 56px; line-height: 0.9; font-weight: 700; color: #2B4BFF">3</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: 24px">Measure</h3><p style="margin: 0; color: #4A4F5A; font-size: 15.5px; line-height: 1.5">We measure the impact, tune relevance and campaigns, and keep improving with clear monthly reporting.</p></div>
+</div>
+</div>
 </section>
 
-<style>
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:clamp(20px,3vw,36px);list-style:none;margin:0;padding:0}
-.steps li{display:grid;gap:10px;align-content:start}
-.steps i{font:800 64px/1 var(--hf);font-style:normal;letter-spacing:-.04em;width:max-content;background:linear-gradient(transparent 58%,var(--mark) 58%,var(--mark) 90%,transparent 90%);padding:0 6px 0 2px}
-.steps h3{font-size:25px;font-weight:800}
-.steps p{color:var(--mute)}
-</style>
-<section id="process">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>How we work together</h2>
-      <p class="lead">A simple, three-step approach that keeps every engagement focused on results you can measure.</p>
-    </div>
-    <ol class="steps">
-      <li><i aria-hidden="true">1</i><h3>Audit</h3><p>I review your current search, data tracking, AI opportunities or app security, and show you where the quick wins and biggest gaps are.</p></li>
-      <li><i aria-hidden="true">2</i><h3>Build</h3><p>I implement the fix — new search experience, clean event tracking, an AI workflow or security hardening — working alongside your team.</p></li>
-      <li><i aria-hidden="true">3</i><h3>Optimise</h3><p>We measure the impact, tune relevance and campaigns, and keep improving with clear monthly reporting.</p></li>
-    </ol>
-  </div>
+<section style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: clamp(36px, 5vw, 64px)">
+<div id="about" style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 3 1 560px; background: #FFFFFF; display: flex; flex-direction: column; gap: 18px">
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.03em">I go deep into the business, then build the fix.</h2>
+<p style="margin: 0; max-width: 68ch; color: #4A4F5A; font-size: 17px; line-height: 1.6">I'm Abubaker Majeed, a technical product manager and hands-on consultant. I started as an iOS developer in 2013, grew into a staff software engineer, and then worked with Smiles Grocery (formerly elGrocer) as a consultant Technical Product Manager on e-commerce search, customer data and mobile app products, working closely with operations, marketing, commercial and data warehouse teams.</p>
+<p style="margin: 0; max-width: 68ch; color: #4A4F5A; font-size: 17px; line-height: 1.6">I've worked with picker and driver app teams, and built tracking and engagement on Segment, Mixpanel, CleverTap and Sendbird. Today I help companies bring the same results to their own products — and put AI tools like Claude to work as a forward deployed engineer.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Algolia</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Segment</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Mixpanel</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">CleverTap</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Sendbird</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">NetSuite</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Plytix</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Adyen</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Firebase</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Fastlane</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Hugging Face</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Kotlin Multiplatform</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Claude AI</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Swift</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Clean Architecture</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">App Clips &amp; Widgets</span><span style="font-size: 13.5px; font-weight: 500; padding: 7px 12px; border-radius: 999px; background: #ECEEF2; border: 1px solid #ECEEF2">Reverse engineering</span></div>
+</div>
+<div id="contact" style="border-radius: 28px; box-sizing: border-box; padding: clamp(22px, 3vw, 36px); flex: 2 1 380px; background: #2B4BFF; color: #FFFFFF; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px"><h2 style="font-family: 'Space Grotesk', Inter, sans-serif; margin: 0; font-size: clamp(32px, 4vw, 52px); line-height: 1; letter-spacing: -0.03em">Let's talk about your project.</h2><p style="margin: 0; font-size: 17px; line-height: 1.5">Tell me what you're working on — search, data, AI or mobile security. I usually reply within one business day.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<a href="mailto:hi@abubakermajeed.com" style="display: flex; flex-direction: column; gap: 2px; background: #FFFFFF; color: #0B0B0F; text-decoration: none; border-radius: 18px; padding: 16px 20px; min-height: 44px"><span style="font-weight: 700">Email</span><span style="font-size: 14.5px; color: #4A4F5A; overflow-wrap: anywhere">hi@abubakermajeed.com</span></a>
+<a target="_blank" rel="noopener" href="https://wa.me/923138157011" style="display: flex; flex-direction: column; gap: 2px; background: #FFFFFF; color: #0B0B0F; text-decoration: none; border-radius: 18px; padding: 16px 20px; min-height: 44px"><span style="font-weight: 700">WhatsApp</span><span style="font-size: 14.5px; color: #4A4F5A; overflow-wrap: anywhere">+92 313 8157011</span></a>
+<a target="_blank" rel="noopener" href="https://www.linkedin.com/in/mabubakermajeed/" style="display: flex; flex-direction: column; gap: 2px; background: #FFFFFF; color: #0B0B0F; text-decoration: none; border-radius: 18px; padding: 16px 20px; min-height: 44px"><span style="font-weight: 700">LinkedIn</span><span style="font-size: 14.5px; color: #4A4F5A; overflow-wrap: anywhere">linkedin.com/in/mabubakermajeed</span></a>
+</div>
+</div>
 </section>
 
-<style>
-.about{background:var(--paper2)}
-.about .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
-.about .body{display:grid;gap:16px}
-.about .body p{color:var(--mute);max-width:65ch}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.pills span{font:500 13px var(--mf);padding:7px 11px;border-radius:7px;border:1px solid var(--line);background:var(--card)}
-@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="about" id="about">
-  <div class="wrap">
-    <h2>A product leader who also <mark>builds</mark>.</h2>
-    <div class="body">
-      <p>I'm Abubaker Majeed, a technical product manager and hands-on consultant. I started as an iOS developer in 2013, grew into a staff software engineer, and now lead e-commerce search, customer data and mobile app products at elGrocer, working closely with operations, marketing, commercial and data warehouse teams.</p>
-      <p>I've worked with picker and driver app teams, and built tracking and engagement on Segment, Mixpanel, CleverTap and Sendbird. Today I help companies bring the same results to their own products — and put AI tools like Claude to work as a forward deployed engineer.</p>
-      <div class="pills" aria-label="Experience with">
-        <span>Algolia</span><span>Segment</span><span>Mixpanel</span><span>CleverTap</span><span>Sendbird</span><span>Claude AI</span><span>Swift</span><span>Clean Architecture</span><span>Firebase</span><span>App Clips &amp; Widgets</span><span>Reverse engineering</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-#contact{background:var(--deep);color:var(--on-deep)}
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-#contact .lead{color:var(--deep-mute)}
-.links{display:grid;gap:12px}
-.link{display:flex;align-items:center;gap:16px;padding:16px 20px;border-radius:12px;border:1.5px solid var(--deep-line);text-decoration:none;min-height:68px;transition:border-color .15s,box-shadow .15s,transform .15s}
-.link:hover{border-color:var(--mark);box-shadow:4px 4px 0 var(--mark);transform:translate(-2px,-2px)}
-.link svg{width:24px;height:24px;flex:none;stroke:var(--mark);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.link b{display:block;font-weight:600}
-.link small{color:var(--deep-mute);font-size:14.5px;overflow-wrap:anywhere}
-@media(max-width:820px){.contact{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="contact">
-  <div class="wrap contact">
-    <div class="sec-head" style="margin:0">
-      <h2>Let's talk about your <mark>project</mark>.</h2>
-      <p class="lead">Tell me what you're working on — search, data, AI or mobile security. I usually reply within one business day.</p>
-    </div>
-    <div class="links">
-      <a class="link" href="mailto:abm@abubakermajeed.com">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-        <span><b>Email</b><small>abm@abubakermajeed.com</small></span>
-      </a>
-      <a class="link" id="wa" href="https://wa.me/923138157011" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z"/><path d="M9 9c0 3 2 5 5 6l1.2-1.4-1.8-1-1 .8c-1-.4-1.6-1-2-2l.8-1-1-1.8z"/></svg>
-        <span><b>WhatsApp</b><small>+92 313 8157011</small></span>
-      </a>
-      <a class="link" id="li" href="https://www.linkedin.com/in/mabubakermajeed/" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
-        <span><b>LinkedIn</b><small>linkedin.com/in/mabubakermajeed</small></span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<style>
-footer{background:var(--deep);color:var(--deep-mute);padding:24px 0;border-top:1px solid var(--deep-line);font-size:14.5px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-</style>
-<footer>
-  <div class="wrap">
-    <span>© <span id="yr">2026</span> Abubaker Majeed</span>
-    <span>abubakermajeed.com</span>
-  </div>
-</footer>
+<footer style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 20px 12px 8px; color: #4A4F5A; font-size: 14.5px"><span>© <span id="yr">2026</span> Abubaker Majeed</span><span>abubakermajeed.com</span></footer>
+</div>
+</div>
 <script>
-{
-  const ic = {
-    search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',
-    data:'<path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/>',
-    ai:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>',
-    shield:'<path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
-    plug:'<path d="M9 7V3M15 7V3M6 7h12v4a6 6 0 0 1-12 0zM12 17v4"/>',
-    compass:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>'
-  };
-  const svc = [
-    ['search','Algolia search & discovery','Fast, relevant search that helps customers find the exact product — and buy it.',['Search audit and relevance tuning','InstantSearch, autocomplete and filters','AI search, recommendations and merchandising']],
-    ['data','Customer data & analytics','Clean, trustworthy tracking so every team works from the same numbers.',['Segment setup and event design','Mixpanel funnels, cohorts and dashboards','CleverTap journeys and engagement campaigns']],
-    ['ai','Claude AI & forward deployed engineering','I embed with your team to put Claude to work on real business problems.',['Use-case discovery and quick prototypes','AI assistants, agents and workflow automation','Rollout, training and safe-use guidelines']],
-    ['shield','Mobile app security','Practical security reviews for iOS and Android apps before they become a problem.',['App and API security review','Secure login, data storage and payments flows','Clear fix list prioritised by risk']],
-    ['plug','Integrations','Connect your store, apps and back office so data flows without manual work.',['ERP and back-office integration','Chat and messaging (Sendbird)','Third-party API and webhook setup']],
-    ['compass','Product leadership on demand','Fractional product management for teams that need direction and delivery.',['Roadmaps tied to business metrics','Working across ops, marketing and commercial','Launch planning and stakeholder updates']]
-  ];
-  const apps = [
-    ['eG','elGrocer by Smiles','Online grocery delivery, UAE','Led iOS development, then moved into technical product management — search, analytics and customer engagement for a large grocery delivery platform.'],
-    ['DS','Drive Safr','Ride-hailing driver app','iOS driver app for the Safr ride service: accept ride requests, view trip details and keep tracking reliable in the background.'],
-    ['CO','CommonOffice','Workplace time-off app','Book vacation and sick leave, track request status, see the team calendar and find co-workers from your phone.']
-  ];
-  // Own products. Add url:'https://apps.apple.com/...' to show a store link on a card.
-  const prods = [
-    {n:'Hardware++', tile:'H++', k:'Hardware diagnostics', d:'Run tests on your iPhone\'s hardware and see what is working as it should.', p:'iPhone', url:''},
-    {n:'ABC Trace Buddies', img:'icons/abc.png', k:'Letter tracing for young children', d:'Children trace each letter with a finger and hear its sound, with a word picture for every letter.', p:'iPhone · iPad', url:''},
-    {n:'Number Trace 1000', img:'icons/number.png', k:'Number tracing, 1 to 1000', d:'Children trace numbers along a guided path and hear each one read aloud.', p:'iPhone · iPad', url:''},
-    {n:'Shape Trace & Color', img:'icons/shape.png', k:'Shapes, colouring and matching', d:'Trace shapes, colour them in and play a friendly matching game.', p:'iPhone · iPad', url:''}
-  ];
-  const certs = [
-    ['Claude Academy: AI Fluency — Framework & Foundations','Anthropic','2026'],
-    ['Artificial Intelligence Micro-Certification (AIC)','Product School','2025'],
-    ['Product Analytics Micro-Certification (PAC)','Product School','2025'],
-    ['Product Experimentation Micro-Certification (PEC)','Product School','2025'],
-    ['Algolia Certified Business User (ACBU)','Algolia','2024'],
-    ['Algolia Search Engineering Basics (ASEB)','Algolia','2024'],
-    ['MCITP','Microsoft','2012']
-  ];
-  const $ = id => document.getElementById(id);
-  const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+(function () {
+var $ = function (id) { return document.getElementById(id); };
+var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+var fill = function (tpl, name, o) { return tpl.replace(new RegExp('\\{\\{' + name + '\\.(\\w+)\\}\\}', 'g'), function (m, k) { return o[k]; }); };
+var T = {"topics": "<button type=\"button\" data-i=\"{{tp.i}}\" aria-pressed=\"{{tp.on}}\" style=\"font: 600 14px Inter, sans-serif; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #6B7080; cursor: pointer; background: {{tp.bg}}; color: {{tp.fg}}\">{{tp.label}}</button>", "problems": "<button type=\"button\" data-i=\"{{pr.i}}\" aria-pressed=\"{{pr.on}}\" style=\"text-align: left; font: 600 15.5px Inter, sans-serif; min-height: 46px; padding: 10px 14px; border-radius: 14px; border: 2px solid #FFFFFF; cursor: pointer; background: {{pr.bg}}; color: {{pr.fg}}\">{{pr.label}}</button>", "hits": "<a href=\"{{hit.href}}\" style=\"display: flex; flex-direction: column; gap: 1px; text-decoration: none; color: #FFFFFF; border-top: 1px solid #2B2D36; padding-top: 8px\"><span style=\"font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #B4B8C4\">{{hit.kind}}</span><span style=\"font-weight: 600; font-size: 15.5px\">{{hit.pre}}<mark style=\"background: #C6F432; color: #0B0B0F; border-radius: 3px\">{{hit.hit}}</mark>{{hit.post}}</span></a>"};
+var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+var calm = function () { return mq.matches; };
 
-  $('svc').innerHTML = svc.map(([i,t,d,l]) =>
-    `<article><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[i]}</svg></div><h3>${esc(t)}</h3><p>${esc(d)}</p><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('');
-  $('applist').innerHTML = apps.map(([i,n,t,d]) =>
-    `<article class="app"><div class="tile" aria-hidden="true">${i}</div><h3>${esc(n)}</h3><small>${esc(t)}</small><p>${esc(d)}</p></article>`).join('');
-  $('prodlist').innerHTML = prods.map(o =>
-    `<article class="prod">${o.img ? `<img src="${o.img}" alt="${esc(o.n)} app icon" width="76" height="76">` : `<div class="tile" aria-hidden="true">${esc(o.tile)}</div>`}<h3>${esc(o.n)}</h3><small>${esc(o.k)}</small><p>${esc(o.d)}</p><em>${esc(o.p)}</em>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">View on the App Store</a>` : ''}</article>`).join('');
-  $('certlist').innerHTML = certs.map(([n,s,y]) =>
-    `<li><b>${esc(n)}</b><span>${esc(s)}</span><time>${y}</time></li>`).join('');
-  $('ncert').textContent = certs.length;
-  $('yr').textContent = new Date().getFullYear();
-
-  // Live search over the page's own content, with matches highlighted
-  const index = [
-    ...svc.map(s => ({k:'Service', t:s[1], d:[s[2], ...s[3]], h:'#services'})),
-    ...prods.map(o => ({k:'Product', t:o.n, d:[o.k, o.d, 'iOS app'], h:'#products'})),
-    ...apps.map(a => ({k:'Client app', t:a[1], d:[a[2], a[3], 'iOS app'], h:'#apps'})),
-    ...certs.map(c => ({k:'Certification', t:c[0], d:[c[1]+' · '+c[2]], h:'#certs'}))
-  ];
-  const q = $('q'), hits = $('hits'), count = $('count');
-  const run = () => {
-    const terms = q.value.toLowerCase().split(/\s+/).filter(Boolean);
-    let res = index.slice(0, 4), label = 'Showing services. Type to search everything on this page.';
-    if (terms.length) {
-      res = index.map(o => {
-        const tl = o.t.toLowerCase(), dl = o.d.join(' ').toLowerCase();
-        let sc = 0;
-        for (const w of terms) { if (tl.includes(w)) sc += 3; else if (dl.includes(w)) sc += 1; else return null; }
-        return {o, sc};
-      }).filter(Boolean).sort((a,b) => b.sc - a.sc).map(r => r.o);
-      label = res.length + (res.length === 1 ? ' result' : ' results') + (res.length > 4 ? ', top 4 shown' : '');
-    }
-    const re = terms.length ? new RegExp('(' + terms.map(w => esc(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|') + ')', 'gi') : null;
-    const hl = s => re ? esc(s).replace(re, '<mark>$1</mark>') : esc(s);
-    hits.innerHTML = res.length ? res.slice(0, 4).map(o => {
-      const snip = o.d.find(x => terms.some(w => x.toLowerCase().includes(w))) || o.d[0];
-      return `<li><a href="${o.h}"><small>${o.k}</small><b>${hl(o.t)}</b><span>${hl(snip)}</span></a></li>`;
-    }).join('') : `<li class="none">Nothing matches “${esc(q.value)}”. Try algolia, claude or security.</li>`;
-    count.textContent = label;
-  };
-  q.addEventListener('input', run);
-  document.querySelectorAll('.chips button').forEach(b => b.addEventListener('click', () => { q.value = b.textContent; run(); }));
-  run();
-
-  // Light motion: the search box demonstrates itself until someone uses it; sections ease in on scroll
-  const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const sleep = ms => new Promise(r => setTimeout(r, ms));
-  let demo = !calm;
-  const stop = () => { demo = false };
-  document.querySelector('.finder').addEventListener('pointerdown', stop);
-  q.addEventListener('focus', stop); q.addEventListener('keydown', stop);
-  (async () => {
-    const words = ['algolia', 'claude', 'security', 'tracing', 'analytics', 'search'];
-    for (let i = 0; demo; i++) {
-      await sleep(2800);
-      while (demo && q.value) { q.value = q.value.slice(0, -1); run(); await sleep(35); }
-      for (const c of words[i % words.length]) { if (!demo) return; q.value += c; run(); await sleep(95); }
-    }
-  })();
-  if (!calm && 'IntersectionObserver' in window) {
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.remove('rv'); io.unobserve(e.target); } }), {rootMargin:'0px 0px -6% 0px'});
-    document.querySelectorAll('.sec-head,.svc,.prod,.app,.certs li,.steps li,.about .body,.links').forEach(el => {
-      if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('rv'); requestAnimationFrame(() => el.classList.add('rvt')); io.observe(el); }
-    });
-  }
-
+/* Rotating headline */
+var heads = [
+['Search', 'Your shoppers search and leave. I find out why.'],
+['CRM', 'Your CRM knows less than your team does. I fix that.'],
+['NetSuite', 'Your catalogue and finance disagree. I get NetSuite straight.'],
+['Payments', 'Your payments fail at the last step. I trace it in Adyen.'],
+['E-commerce', 'Your e-commerce pain points, solved at the root.']
+];
+var step = 0, auto = !calm(), h = $('headline'), topics = $('topics'), pause = $('hl-pause');
+function drawTopics() {
+  topics.innerHTML = heads.map(function (x, i) { var on = i === step; return fill(T.topics, 'tp', { i: i, label: esc(x[0]), on: on, bg: on ? '#C6F432' : 'transparent', fg: on ? '#0B0B0F' : '#FFFFFF' }); }).join('');
+  pause.textContent = auto ? 'Pause' : 'Play';
 }
+topics.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; step = +b.getAttribute('data-i'); auto = false; h.textContent = heads[step][1]; h.style.opacity = 1; drawTopics(); });
+pause.addEventListener('click', function () { auto = !auto; drawTopics(); });
+setInterval(function () {
+  if (!auto || calm() || document.hidden) return;
+  h.style.opacity = 0;
+  setTimeout(function () { step = (step + 1) % heads.length; h.textContent = heads[step][1]; h.style.opacity = 1; drawTopics(); }, 260);
+}, 3600);
+drawTopics();
+
+/* Problem picker */
+var raw = [
+['Customers can\u2019t find products', 'A search audit. I check relevance, autocomplete and filters, then tune them so shoppers find the exact product.', 'Algolia · Plytix · Hugging Face', 'Search%20audit'],
+['We don\u2019t trust our data', 'A tracking audit. I review your events and fix the setup so every team works from the same numbers.', 'Segment · Mixpanel · CleverTap', 'Data%20and%20tracking%20audit'],
+['We want AI but don\u2019t know where to start', 'Use-case discovery. I find where AI saves real work, then build a quick prototype with your team.', 'Claude AI · Hugging Face', 'Getting%20started%20with%20AI'],
+['Our app needs a security check', 'A security review of your app and its API, ending in a clear fix list prioritised by risk.', 'iOS · Android', 'Mobile%20app%20security%20review']
+];
+var sel = 0, probs = $('problems');
+function drawProbs() {
+  probs.innerHTML = raw.map(function (x, i) { var on = i === sel; return fill(T.problems, 'pr', { i: i, label: esc(x[0]), on: on, bg: on ? '#FFFFFF' : 'transparent', fg: on ? '#0B0B0F' : '#FFFFFF' }); }).join('');
+  $('ans-text').textContent = raw[sel][1]; $('ans-tools').textContent = raw[sel][2];
+  $('ans-mail').href = 'mailto:hi@abubakermajeed.com?subject=' + raw[sel][3];
+}
+probs.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; sel = +b.getAttribute('data-i'); drawProbs(); });
+drawProbs();
+
+/* Search demo */
+var idx = [
+['Service', 'Algolia search & discovery', 'relevance instantsearch autocomplete filters recommendations merchandising', '#services'],
+['Service', 'Customer data & analytics', 'segment mixpanel clevertap tracking funnels dashboards campaigns', '#services'],
+['Service', 'Claude AI & forward deployed engineering', 'agents assistants automation prototypes', '#services'],
+['Service', 'Mobile app security', 'ios android api review login payments', '#services'],
+['Service', 'Integrations', 'erp sendbird chat api webhook', '#services'],
+['Service', 'Technical product leadership on demand', 'tech team support product manager forward deployed engineer roadmap', '#services'],
+['Service', 'Mobile architecture with Kotlin Multiplatform', 'kmp kotlin ios android shared code structure', '#services'],
+['Service', 'AI-driven development', 'ai memory skills product tech feature delivery', '#services'],
+['Tool', 'Algolia', 'search discovery relevance instantsearch merchandising', '#tools'],
+['Tool', 'Segment', 'customer data streaming reverse etl data graph profiles', '#tools'],
+['Tool', 'Mixpanel', 'product analysis gmv abv funnels cohorts dashboards', '#tools'],
+['Tool', 'CleverTap', 'marketing crm journeys campaigns push', '#tools'],
+['Tool', 'Sendbird', 'customer service support chat messaging', '#tools'],
+['Tool', 'Hugging Face', 'ai models catalogue guardrails ndcg search discovery gcc', '#tools'],
+['Tool', 'NetSuite', 'erp catalogue finance integration', '#tools'],
+['Tool', 'Plytix', 'product information catalogue pim', '#tools'],
+['Tool', 'Adyen', 'payments 3ds pos checkout cards', '#tools'],
+['Tool', 'Firebase + Fastlane', 'mobile automation builds testing release ui ux', '#tools'],
+['My app', 'Hardware++', 'iphone hardware diagnostics tests', '#products'],
+['My app', 'Device Hardware Pro', 'mac hardware diagnostics tests', '#products'],
+['My app', 'AirMesh', 'share files music voice wifi', '#products'],
+['My app', 'Avatar Studio: Talking Photo', 'talking avatar selfie voice video', '#products'],
+['My app', 'Trace & Learn ABC', 'letters tracing children kids', '#products'],
+['My app', 'Trace and Learn Numbers', 'numbers tracing children kids', '#products'],
+['My app', 'Trace and Learn Shapes', 'shapes colouring matching tracing kids', '#products'],
+['Client work', 'Smiles Grocery', 'elgrocer grocery delivery search analytics consultant product management', '#work'],
+['Client app', 'Drive Safr', 'ride-hailing driver ios app', '#work'],
+['Client app', 'CommonOffice', 'workplace vacation leave ios app', '#work'],
+['Certification', 'Algolia Search Engineering Basics (ASEB)', 'algolia 2024', '#certs'],
+['Certification', 'Algolia Certified Business User (ACBU)', 'algolia 2024', '#certs'],
+['Certification', 'Claude Academy: AI Fluency', 'anthropic 2026', '#certs'],
+['Certification', 'Product Analytics Micro-Certification (PAC)', 'product school 2025', '#certs']
+];
+var q = $('demo-q'), hitsEl = $('hits'), none = $('nohits');
+function search() {
+  var w = q.value.trim().toLowerCase(), hits = [];
+  for (var i = 0; i < idx.length; i++) {
+    var t = idx[i][1], at = w ? t.toLowerCase().indexOf(w) : 0, inKeys = w && idx[i][2].indexOf(w) >= 0;
+    if (!w) { if (hits.length < 3) hits.push({ kind: idx[i][0], pre: t, hit: '', post: '', href: idx[i][3], rank: 0 }); }
+    else if (at >= 0) hits.push({ kind: idx[i][0], pre: t.slice(0, at), hit: t.slice(at, at + w.length), post: t.slice(at + w.length), href: idx[i][3], rank: 0 });
+    else if (inKeys) hits.push({ kind: idx[i][0], pre: t, hit: '', post: '', href: idx[i][3], rank: 1 });
+  }
+  hits.sort(function (a, b) { return a.rank - b.rank; });
+  hits = hits.slice(0, 3);
+  hitsEl.innerHTML = hits.map(function (x) { return fill(T.hits, 'hit', { kind: esc(x.kind), pre: esc(x.pre), hit: esc(x.hit), post: esc(x.post), href: x.href }); }).join('');
+  none.hidden = hits.length > 0;
+}
+q.addEventListener('input', search);
+search();
+
+/* Apps row: slow auto-scroll that stops when someone is using it */
+var row = $('apps-row'), rowBtn = $('apps-pause'), rowAuto = !calm(), hold = false;
+['mouseenter', 'focusin', 'touchstart', 'pointerdown'].forEach(function (ev) { row.addEventListener(ev, function () { hold = true; }, { passive: true }); });
+['mouseleave', 'focusout'].forEach(function (ev) { row.addEventListener(ev, function () { hold = false; }); });
+function drawRow() { rowBtn.textContent = rowAuto ? 'Pause scrolling' : 'Play scrolling'; }
+rowBtn.addEventListener('click', function () { rowAuto = !rowAuto; drawRow(); });
+setInterval(function () {
+  if (!rowAuto || hold || calm() || document.hidden) return;
+  if (row.scrollLeft + row.clientWidth >= row.scrollWidth - 8) row.scrollTo({ left: 0, behavior: 'smooth' });
+  else row.scrollBy({ left: 316, behavior: 'smooth' });
+}, 2800);
+drawRow();
+if (mq.addEventListener) mq.addEventListener('change', function () { if (calm()) { auto = false; rowAuto = false; h.style.opacity = 1; drawTopics(); drawRow(); } });
+document.getElementById('yr').textContent = new Date().getFullYear();
+})();
 </script>
 </body>
 </html>
