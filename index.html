@@ -37,6 +37,25 @@ button:focus-visible,a:focus-visible,input:focus-visible,section:focus-visible{o
 @media (hover:none){.tnav{opacity:1;width:44px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Abubaker Majeed", "url": "https://abubakermajeed.com/", "email": "mailto:hi@abubakermajeed.com", "jobTitle": "Search, data and AI consultant", "sameAs": ["https://www.linkedin.com/in/mabubakermajeed/"], "knowsAbout": ["Algolia", "Segment", "Mixpanel", "CleverTap", "Sendbird", "NetSuite", "Adyen", "Kotlin Multiplatform", "E-commerce search"]}</script>
+<!-- Firebase Analytics -->
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDEISAABPI21fTPA7aoLkn27gT6_tYqfgc",
+    authDomain: "piano-c8c4c.firebaseapp.com",
+    databaseURL: "https://piano-c8c4c.firebaseio.com",
+    projectId: "piano-c8c4c",
+    storageBucket: "piano-c8c4c.firebasestorage.app",
+    messagingSenderId: "299017816469",
+    appId: "1:299017816469:web:668466f723db4a3027ce9c",
+    measurementId: "G-DSDKPLJ8T9"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  getAnalytics(app);
+</script>
 </head>
 <body>
 <div style="background: #ECEEF2; color: #0B0B0F; font-family: Inter, system-ui, sans-serif; padding: clamp(12px, 3vw, 40px); box-sizing: border-box">
