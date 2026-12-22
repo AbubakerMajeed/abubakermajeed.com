@@ -4,12 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude AI Consultant &amp; Forward Deployed Engineer | Abubaker Majeed</title>
-<meta name="description" content="Claude AI consultant and forward deployed engineer. I embed with your team to find real use cases, build AI assistants, agents and workflow automation, and roll them out safely.">
+<meta name="description" content="Practical AI inside product teams: use-case discovery, prototypes, assistants and workflow automation with Claude, rolled out with training and safe-use guidelines.">
 <link rel="canonical" href="https://abubakermajeed.com/claude-ai-consultant/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Abubaker Majeed">
 <meta property="og:title" content="Claude AI Consultant &amp; Forward Deployed Engineer | Abubaker Majeed">
-<meta property="og:description" content="Claude AI consultant and forward deployed engineer. I embed with your team to find real use cases, build AI assistants, agents and workflow automation, and roll them out safely.">
+<meta property="og:description" content="Practical AI inside product teams: use-case discovery, prototypes, assistants and workflow automation with Claude, rolled out with training and safe-use guidelines.">
 <meta property="og:url" content="https://abubakermajeed.com/claude-ai-consultant/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Claude AI Consultant &amp; Forward Deployed Engineer | Abubaker Majeed">
+<meta name="twitter:description" content="Practical AI inside product teams: use-case discovery, prototypes, assistants and workflow automation with Claude, rolled out with training and safe-use guidelines.">
+<meta name="theme-color" content="#0B0B0F">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,105 +26,187 @@
   gtag('js', new Date());
   gtag('config', 'G-DSDKPLJ8T9');
 </script>
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <style>
 body{margin:0;background:#ECEEF2;color:#0B0B0F;font-family:Inter,system-ui,sans-serif}
 a{color:inherit}a:hover{opacity:.85}
 .wrap{max-width:1200px;margin:0 auto;padding:clamp(12px,3vw,40px);display:flex;flex-direction:column;gap:16px;box-sizing:border-box}
-header{background:#fff;border-radius:999px;padding:10px 10px 10px 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}
-.logo{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:20px;text-decoration:none}
+header.top{background:#fff;border-radius:999px;padding:10px 10px 10px 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}
+.logo{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:20px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.mark{font-size:24px;letter-spacing:-.04em}.mark span{background:#2B4BFF;color:#fff;padding:.06em .12em;border-radius:.14em;margin-left:.04em}
 nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
 nav a{text-decoration:none;font-weight:500;font-size:15.5px;padding:12px 6px}
 .btn{display:inline-block;background:#C6F432;color:#0B0B0F;text-decoration:none;font-weight:700;padding:16px 26px;border-radius:999px}
 .btn.dark{background:#0B0B0F;color:#fff;padding:13px 22px;font-weight:600}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid #fff}
 .card{background:#fff;border-radius:28px;padding:clamp(22px,3vw,40px);box-sizing:border-box}
-.hero{background:#0B0B0F;color:#fff}
+.hero{background:#0B0B0F;color:#fff;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.hero .copy{flex:1 1 520px;min-width:0}
+.hero .visual{flex:0 1 360px;min-width:0}
 .eyebrow{font-size:14px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#C6F432;margin:0 0 14px}
 h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;letter-spacing:-.02em;margin:0}
-h1{font-size:clamp(34px,5vw,64px);line-height:1.03;max-width:18ch}
-h2{font-size:clamp(28px,3.4vw,44px);line-height:1.05;margin-bottom:18px}
+h1{font-size:clamp(36px,5vw,68px);line-height:1.02}
+.hero h1{max-width:16ch}
+h2{font-size:clamp(28px,3.4vw,44px);line-height:1.05;margin-bottom:12px}
 h3{font-size:20px;line-height:1.2;margin-bottom:6px}
-.lead{font-size:19px;line-height:1.55;max-width:60ch;color:#C9CCD4;margin:18px 0 28px}
+.lead{font-size:19px;line-height:1.55;max-width:60ch;color:#C9CCD4;margin:18px 0 10px}
+.tag{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:clamp(18px,2vw,24px);color:#C6F432;margin:0 0 26px}
+.sub{color:#4A4F5A;font-size:18px;line-height:1.5;max-width:62ch;margin:0 0 22px}
 .note{font-size:14.5px;color:#9EA3AE;margin:14px 0 0}
+.card .note{color:#6B7080}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.creds{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:18px 22px}
+.creds b{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:#4A4F5A;margin-right:6px}
+.chip{font-size:13.5px;font-weight:600;padding:8px 13px;border-radius:999px;background:#ECEEF2}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.item{background:#F4F5F7;border-radius:18px;padding:20px}
+.item p{margin:0;color:#4A4F5A;line-height:1.5}
+.svc{border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.svc p{margin:0;line-height:1.5}
+.svc ul{margin:0;padding-left:18px;line-height:1.6}
+.svc .more{margin-top:auto;font-weight:700}
+.svc.main{background:#C6F432}
+.svc.alt{background:#F4F5F7}
+.svc.dark{background:#0B0B0F;color:#fff}
+.label{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4A4F5A}
+.svc.dark .label{color:#B4B8C4}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:#2B4BFF;color:#fff;border-radius:22px;padding:24px}
+.step b{display:block;font-size:32px;font-family:'Space Grotesk',Inter,sans-serif}
+.step .when{display:block;font-size:13px;font-weight:600;color:#C6F432;margin:2px 0 6px}
+.step p{margin:6px 0 0;line-height:1.5;color:#E3E7FF}
 ul.ticks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 ul.ticks li{padding:14px 16px;border-radius:14px;background:#F4F5F7;font-size:16.5px;line-height:1.45}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.grid .item{background:#F4F5F7;border-radius:18px;padding:20px}
-.grid p{margin:0;color:#4A4F5A;line-height:1.5}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.step{background:#2B4BFF;color:#fff;border-radius:22px;padding:24px}
-.step b{display:block;font-size:36px;font-family:'Space Grotesk',Inter,sans-serif}
-.step p{margin:6px 0 0;line-height:1.5;color:#E3E7FF}
+.exp{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+.exp dl{margin:0;display:grid;gap:14px}
+.exp dt{font-weight:700}.exp dd{margin:4px 0 0;color:#4A4F5A;line-height:1.5}
+.about p{color:#4A4F5A;font-size:17px;line-height:1.6;max-width:68ch;margin:0 0 14px}
 details{border-top:1px solid #E1E3E8;padding:16px 0}
 summary{font-weight:600;font-size:17.5px;cursor:pointer}
 details p{margin:10px 0 0;color:#4A4F5A;line-height:1.55}
-.cta{background:#C6F432;text-align:left}
+.cta{background:#C6F432}
 .cta .btn{background:#0B0B0F;color:#fff}
-.more{display:flex;flex-wrap:wrap;gap:10px}
-.more a{background:#fff;border-radius:999px;padding:10px 16px;text-decoration:none;font-weight:500}
-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:12px;color:#4A4F5A;font-size:14.5px}
-@media (max-width:900px){.grid,.steps{grid-template-columns:1fr}}
-a:focus-visible,summary:focus-visible{outline:3px solid #2B4BFF;outline-offset:3px}
+.contact{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:start}
+.links{display:grid;gap:10px}
+.links a{display:flex;flex-direction:column;gap:2px;background:#fff;border-radius:16px;padding:14px 18px;text-decoration:none}
+.links small{font-size:12.5px;font-weight:600;color:#4A4F5A;text-transform:uppercase;letter-spacing:.05em}
+.more-links{display:flex;flex-wrap:wrap;gap:10px}
+.more-links a{background:#fff;border-radius:999px;padding:10px 16px;text-decoration:none;font-weight:500}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding:12px;color:#4A4F5A;font-size:14.5px}
+footer nav{gap:6px 16px}footer nav a{padding:4px 0;font-size:14.5px;font-weight:400}
+.offer{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.offer .facts{display:grid;gap:10px;align-content:start}
+.fact{background:#F4F5F7;border-radius:14px;padding:12px 16px}
+.fact small{display:block;font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#4A4F5A}
+.demo{display:flex;flex-direction:column;gap:8px}
+.demo .q{height:44px;border-radius:12px;background:#fff;color:#0B0B0F;display:flex;align-items:center;gap:8px;padding:0 14px;font-weight:600}
+.demo .r{border-radius:12px;background:#1C1E26;color:#B4B8C4;padding:11px 14px;font-size:14px;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.demo .r.best{background:#C6F432;color:#0B0B0F}
+.demo .cap{font-size:13px;color:#9EA3AE;margin-top:6px}
+.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:980px){.grid4,.steps{grid-template-columns:repeat(2,1fr)}.grid3,.apps{grid-template-columns:1fr 1fr}.exp,.contact,.offer{grid-template-columns:1fr}}
+@media (max-width:640px){.grid2,.grid3,.grid4,.steps,.apps{grid-template-columns:1fr}header.top{border-radius:24px}}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #2B4BFF;outline-offset:3px}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Claude AI consultant · Forward deployed engineer", "description": "Claude AI consultant and forward deployed engineer. I embed with your team to find real use cases, build AI assistants, agents and workflow automation, and roll them out safely.", "url": "https://abubakermajeed.com/claude-ai-consultant/", "provider": {"@type": "Person", "name": "Abubaker Majeed", "url": "https://abubakermajeed.com/", "email": "mailto:hi@abubakermajeed.com"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a forward deployed engineer?", "acceptedAnswer": {"@type": "Answer", "text": "Someone who joins your team to build hands-on, rather than advising from outside. I work alongside your people on your real problems."}}, {"@type": "Question", "name": "Do we need a big AI budget to start?", "acceptedAnswer": {"@type": "Answer", "text": "No. The first step is finding one use case worth proving, then a quick prototype."}}, {"@type": "Question", "name": "What happens on the free call?", "acceptedAnswer": {"@type": "Answer", "text": "A 30-minute call about where your team loses time. You leave with the first use cases I would look at. There is no obligation."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Abubaker Majeed — E-commerce Search & Product Growth Consulting", "url": "https://abubakermajeed.com/", "email": "mailto:hi@abubakermajeed.com", "areaServed": ["Saudi Arabia", "United Arab Emirates", "Qatar", "Bahrain", "Kuwait", "Oman"], "founder": {"@type": "Person", "name": "Abubaker Majeed", "sameAs": ["https://www.linkedin.com/in/mabubakermajeed/"]}, "knowsAbout": ["E-commerce search", "Algolia", "Product discovery", "Product analytics", "Segment", "Mixpanel", "CleverTap", "A/B testing", "Product management"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Practical AI in Product Teams", "description": "Practical AI inside product teams: use-case discovery, prototypes, assistants and workflow automation with Claude, rolled out with training and safe-use guidelines.", "url": "https://abubakermajeed.com/claude-ai-consultant/", "areaServed": ["Saudi Arabia", "United Arab Emirates", "Qatar", "Bahrain", "Kuwait", "Oman"], "provider": {"@type": "Person", "name": "Abubaker Majeed", "url": "https://abubakermajeed.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the free call a free audit?", "acceptedAnswer": {"@type": "Answer", "text": "No. The free 30-minute call is for understanding your problem and whether there is a good fit. If there is, the next step is a fixed-scope paid assessment."}}, {"@type": "Question", "name": "Do we need a big AI budget to start?", "acceptedAnswer": {"@type": "Answer", "text": "No. The first step is finding one use case worth proving, then a quick prototype."}}]}</script>
 </head>
 <body>
 <div class="wrap">
-<header>
-<a class="logo" href="/">Abubaker Majeed</a>
-<nav aria-label="Main"><a href="/#services">Services</a><a href="/#about">About</a><a class="btn dark" href="https://calendly.com/26abubaker/30min?utm_source=website&utm_medium=service_page&utm_campaign=claude-ai" target="_blank" rel="noopener">Book a call</a></nav>
+<header class="top">
+<a class="logo" href="/" aria-label="Abubaker Majeed, home"><span class="mark" aria-hidden="true">AB<span>M</span></span>Abubaker Majeed</a>
+<nav aria-label="Main"><a href="/#services">Services</a><a href="/#experience">Experience</a><a href="/#how">How we work</a><a href="/#about">About</a><a class="btn dark" data-cta="nav" href="https://calendly.com/26abubaker/30min?utm_source=website&amp;utm_medium=claude_ai&amp;utm_campaign=claude_ai&amp;utm_content=nav" target="_blank" rel="noopener">Book a call &rarr;</a></nav>
 </header>
 
 <section class="card hero">
-<p class="eyebrow">Claude AI consultant · Forward deployed engineer</p>
+<div class="copy">
+<p class="eyebrow">Practical AI in product teams</p>
 <h1>Put Claude to work on real business problems.</h1>
-<p class="lead">AI is only useful once you know the real problem. I embed with your team, find where Claude helps, build it, and roll it out with training and safe-use guidelines.</p>
-<a class="btn" href="https://calendly.com/26abubaker/30min?utm_source=website&utm_medium=service_page&utm_campaign=claude-ai" target="_blank" rel="noopener">Book a free 30-minute call →</a>
-<p class="note">30 minutes, no obligation. You leave with the first things I would fix.</p>
+<p class="lead">AI is only useful once you know the real problem. I work inside your team to find where Claude helps, build it, and roll it out with training and safe-use guidelines.</p>
+<div class="ctas" style="margin-top:22px"><a class="btn" data-cta="hero" href="https://calendly.com/26abubaker/30min?utm_source=website&amp;utm_medium=claude_ai&amp;utm_campaign=claude_ai&amp;utm_content=hero" target="_blank" rel="noopener">Book a free 30-minute call &rarr;</a></div>
+<p class="note">30 minutes on video. We look at your store and agree whether a paid engagement makes sense. No obligation.</p>
+</div>
 </section>
 
 <section class="card">
 <h2>Sound familiar?</h2>
-<ul class="ticks"><li>AI pilots that never reach real work</li><li>Teams unsure where AI actually helps</li><li>Repeated manual tasks that eat team time</li><li>AI output that ignores your product, code and rules</li><li>No guidelines for using AI safely</li></ul>
+<ul class="ticks"><li>AI pilots that never reach real work</li><li>Teams unsure where AI actually helps</li><li>Repeated manual tasks that eat team time</li><li>AI output that ignores your product, code and rules</li></ul>
 </section>
 
 <section class="card">
 <h2>What I do</h2>
-<div class="grid"><div class="item"><h3>Use-case discovery and quick prototypes</h3><p>Find where Claude saves time or money, and prove it with a working prototype.</p></div><div class="item"><h3>AI assistants, agents and workflow automation</h3><p>Built inside your team, on your real processes.</p></div><div class="item"><h3>Rollout, training and safe-use guidelines</h3><p>So people use it well and safely.</p></div><div class="item"><h3>AI-driven development</h3><p>Project memory so the AI knows your product, code and rules, and reusable skills for the tasks your team repeats.</p></div><div class="item"><h3>Product and tech from one brief</h3><p>Product and engineering working from the same brief, so features ship as specified.</p></div><div class="item"><h3>AI models for the catalogue</h3><p>Open models from Hugging Face tested, with guardrails on what they may suggest.</p></div></div>
+<div class="grid3"><div class="item"><h3>Use-case discovery and quick prototypes</h3><p>Find where Claude saves time or money, and prove it with a working prototype.</p></div><div class="item"><h3>Assistants and workflow automation</h3><p>Built inside your team, on your real processes.</p></div><div class="item"><h3>Rollout, training and guidelines</h3><p>So people use it well and safely.</p></div><div class="item"><h3>AI-driven development</h3><p>Project memory and reusable skills, so product and engineering work from one brief.</p></div><div class="item"><h3>AI for the catalogue</h3><p>Open models tested on catalogue updates, with guardrails on what they may suggest.</p></div><div class="item"><h3>Inside fractional leadership</h3><p>Often delivered as part of a fractional product engagement.</p></div></div>
 </section>
 
-<section class="card">
+<section class="card" data-track-view="how">
 <h2>How we work together</h2>
 <div class="steps">
-<div class="step"><b>1</b><h3>Audit</h3><p>I review what you have today and show you where the quick wins and biggest gaps are.</p></div>
-<div class="step"><b>2</b><h3>Build</h3><p>I implement the fix, working alongside your team.</p></div>
-<div class="step"><b>3</b><h3>Measure</h3><p>We measure the impact and keep improving, with clear monthly reporting.</p></div>
+<div class="step"><b>1</b><h3>Free call</h3><span class="when">30 minutes</span><p>We look at your situation and agree whether a paid engagement makes sense.</p></div>
+<div class="step"><b>2</b><h3>Assess</h3><span class="when">Fixed scope</span><p>A short use-case review that picks the one AI case worth proving first.</p></div>
+<div class="step"><b>3</b><h3>Build</h3><span class="when">Project</span><p>I implement the changes with your team or agency, in priority order.</p></div>
+<div class="step"><b>4</b><h3>Measure</h3><span class="when">Monthly</span><p>We track the agreed metrics and keep improving.</p></div>
 </div>
-<p style="margin:22px 0 0"><a class="btn" href="https://calendly.com/26abubaker/30min?utm_source=website&utm_medium=service_page&utm_campaign=claude-ai" target="_blank" rel="noopener">Start with a free 30-minute call →</a></p>
 </section>
 
 <section class="card">
 <h2>Experience and certifications</h2>
-<ul class="ticks"><li>Claude Academy: AI Fluency — Framework &amp; Foundations (Anthropic, 2026)</li><li>Artificial Intelligence Micro-Certification (Product School, 2025)</li><li>Technical product manager and hands-on engineer, building products since 2013</li></ul>
+<ul class="ticks"><li>Claude Academy: AI Fluency — Framework &amp; Foundations (Anthropic, 2026)</li><li>Artificial Intelligence Micro-Certification (Product School, 2025)</li><li>Technical product manager and hands-on engineer since 2013</li></ul>
 </section>
 
 <section class="card">
 <h2>Questions</h2>
-<details><summary>What is a forward deployed engineer?</summary><p>Someone who joins your team to build hands-on, rather than advising from outside. I work alongside your people on your real problems.</p></details><details><summary>Do we need a big AI budget to start?</summary><p>No. The first step is finding one use case worth proving, then a quick prototype.</p></details><details><summary>What happens on the free call?</summary><p>A 30-minute call about where your team loses time. You leave with the first use cases I would look at. There is no obligation.</p></details>
+<details><summary>Is the free call a free audit?</summary><p>No. The free 30-minute call is for understanding your problem and whether there is a good fit. If there is, the next step is a fixed-scope paid assessment.</p></details><details><summary>Do we need a big AI budget to start?</summary><p>No. The first step is finding one use case worth proving, then a quick prototype.</p></details>
 </section>
 
-<section class="card cta">
-<h2>Let's look at your setup.</h2>
+<section class="card cta" data-track-view="final-cta">
+<h2>Let&#x27;s find your first AI use case.</h2>
 <p style="font-size:18px;line-height:1.5;max-width:60ch;margin:0 0 22px">Book a free 30-minute call, or email <a href="mailto:hi@abubakermajeed.com">hi@abubakermajeed.com</a>. I usually reply within one business day.</p>
-<a class="btn" href="https://calendly.com/26abubaker/30min?utm_source=website&utm_medium=service_page&utm_campaign=claude-ai" target="_blank" rel="noopener">Book a free 30-minute call →</a>
+<a class="btn" data-cta="final" href="https://calendly.com/26abubaker/30min?utm_source=website&amp;utm_medium=claude_ai&amp;utm_campaign=claude_ai&amp;utm_content=final" target="_blank" rel="noopener">Book a free 30-minute call &rarr;</a>
 </section>
 
 <section>
-<p style="margin:8px 12px 10px;font-weight:600">Other services</p>
-<div class="more"><a href="/algolia-consultant/">Algolia &amp; e-commerce search</a><a href="/netsuite-consultant/">NetSuite &amp; integrations</a><a href="/customer-data-consultant/">Segment, Mixpanel &amp; CleverTap</a><a href="/">All services</a></div>
+<p style="margin:8px 12px 10px;font-weight:600">More</p>
+<div class="more-links"><a href="/algolia-consultant/">Search &amp; discovery</a><a href="/customer-data-consultant/">Product analytics &amp; growth</a><a href="/fractional-product-lead/">Fractional product leadership</a><a href="/netsuite-consultant/">NetSuite &amp; integrations</a><a href="/apps/">Apps I&#x27;ve built</a><a href="/">Home</a></div>
 </section>
-
-<footer><span>© 2026 Abubaker Majeed</span><a href="/">abubakermajeed.com</a></footer>
+<footer><span>&copy; 2026 Abubaker Majeed &middot; E-commerce search &amp; product growth consulting</span><nav aria-label="Footer"><a href="/algolia-consultant/">Search &amp; discovery</a><a href="/customer-data-consultant/">Product analytics &amp; growth</a><a href="/fractional-product-lead/">Fractional product leadership</a><a href="/netsuite-consultant/">NetSuite &amp; integrations</a><a href="/claude-ai-consultant/">Claude AI</a><a href="/apps/">Apps I&#x27;ve built</a></nav></footer>
 </div>
+<script>
+(function () {
+  function ev(n, p) { if (window.gtag) gtag('event', n, p || {}); }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a') : null; if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (a.hasAttribute('data-cta')) {
+      var loc = a.getAttribute('data-cta');
+      ev('cta_click', { cta_location: loc, page_path: location.pathname });
+      if (/calendly\.com/.test(href) && window.Calendly && Calendly.initPopupWidget) {
+        e.preventDefault();
+        Calendly.initPopupWidget({ url: href });
+        ev('booking_open', { cta_location: loc, page_path: location.pathname });
+      }
+    } else if (/^mailto:/.test(href)) { ev('contact_click', { method: 'email', page_path: location.pathname }); }
+    else if (/wa\.me/.test(href)) { ev('contact_click', { method: 'whatsapp', page_path: location.pathname }); }
+    else if (/linkedin\.com/.test(href)) { ev('contact_click', { method: 'linkedin', page_path: location.pathname }); }
+    else if (/apps\.apple\.com/.test(href)) { ev('app_store_click', { page_path: location.pathname }); }
+  });
+  window.addEventListener('message', function (e) {
+    if (e.origin !== 'https://calendly.com' || !e.data || !e.data.event) return;
+    if (e.data.event === 'calendly.event_scheduled') { ev('book_call', { page_path: location.pathname }); }
+  });
+  var els = document.querySelectorAll('[data-track-view]');
+  if ('IntersectionObserver' in window && els.length) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (x) {
+        if (x.isIntersecting) { ev('section_view', { section: x.target.getAttribute('data-track-view'), page_path: location.pathname }); io.unobserve(x.target); }
+      });
+    }, { threshold: 0.4 });
+    els.forEach(function (el) { io.observe(el); });
+  }
+})();
+</script>
 </body>
 </html>
