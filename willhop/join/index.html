@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Join me on Willhop</title>
+<meta property="og:title" content="Join me on Willhop">
+<meta property="og:description" content="Going out? Will hop. Neighbours pick things up for each other.">
+<style>
+  :root { --sun: #FFE08A; --ink: #14233F; --hop: #FF6240; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--sun); color: var(--ink); font: 18px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 460px; margin: 0 auto; padding: 40px 20px; display: grid; gap: 18px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0; }
+  p { margin: 0; }
+  .card { background: #fff; border-radius: 20px; padding: 20px; display: grid; gap: 12px; }
+  .code { font-size: 38px; font-weight: 800; letter-spacing: 4px; text-align: center; overflow-wrap: anywhere; }
+  a.btn, button { display: block; width: 100%; min-height: 54px; border: 0; border-radius: 16px; padding: 14px; font: inherit; font-weight: 700; text-align: center; text-decoration: none; cursor: pointer; }
+  .main { background: var(--hop); color: var(--ink); }
+  .dark { background: var(--ink); color: #fff; }
+  .line { background: #fff; color: var(--ink); border: 2px solid var(--ink) !important; }
+  :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  [hidden] { display: none !important; }
+  .ur { direction: rtl; text-align: right; line-height: 2; }
+</style>
+</head>
+<body>
+<main>
+  <p><strong>Willhop</strong></p>
+  <h1 id="title">Your people are on Willhop</h1>
+  <p id="lead">Someone going to the shop can bring what you need. You pay them directly. It is free.</p>
+  <div class="card" id="has">
+    <p>Your invite code</p>
+    <div class="code" id="code"></div>
+    <a class="btn main" id="open" href="#">I have Willhop, open it</a>
+    <a class="btn dark" id="get" href="#" hidden>Get Willhop</a>
+    <p id="soon">Willhop is not in the App Store yet. Ask the person who sent this how to get it.</p>
+    <button class="line" id="copy" type="button">Copy the code</button>
+  </div>
+  <div class="card" id="none" hidden><p>This link has no invite code. Ask for a new one.</p></div>
+  <p>New here? Install Willhop, then <strong>tap this same link again</strong> and your code is filled in for you. You are in straight away.</p>
+  <p class="ur" lang="ur">پہلے ول ہاپ انسٹال کریں، پھر یہی لنک دوبارہ کھولیں۔ کوڈ خود لکھا ہوا ملے گا۔</p>
+</main>
+<script>
+  // Fill these in when the app has a TestFlight or store page.
+  var IOS = '', ANDROID = '';
+  var m = /[?&]c=([A-Za-z0-9]{4,12})(?:&|$)/.exec(location.search), $ = function (id) { return document.getElementById(id); };
+  if (!m) { $('has').hidden = true; $('none').hidden = false; }
+  else {
+    var code = m[1].toUpperCase(), store = /android/i.test(navigator.userAgent) ? ANDROID : IOS;
+    $('code').textContent = code; $('open').href = 'willhop://join/' + code;
+    if (store) { $('get').href = store; $('get').hidden = false; $('soon').hidden = true; }
+    $('copy').onclick = function () { navigator.clipboard.writeText(code).then(function () { $('copy').textContent = 'Copied'; }, function () { $('copy').textContent = 'Press and hold the code to copy it'; }); };
+  }
+</script>
+</body>
+</html>
