@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chirpiyo: talking cards in your own voice</title>
+<meta name="description" content="Pick a card, record your message, and a cartoon says it in your voice. Share it as a video for birthdays, Eid, weddings and thank-yous.">
+<!-- Hidden from search engines until launch: set LIVE = True in build.py. -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://abubakermajeed.com/chirpiyo/">
+<meta property="og:type" content="website"><meta property="og:title" content="Chirpiyo: talking cards in your own voice"><meta property="og:description" content="Pick a card, record your message, and a cartoon says it in your voice. Share it as a video for birthdays, Eid, weddings and thank-yous.">
+<meta property="og:url" content="https://abubakermajeed.com/chirpiyo/"><meta property="og:image" content="https://abubakermajeed.com/chirpiyo/img/share.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFC21A"><link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
+<style>
+@font-face{font-family:Grandstander;font-weight:800;font-display:swap;src:url(fonts/grandstander-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Atkinson;font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-next-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Atkinson;font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-next-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light;--gold:#FFC21A;--navy:#0E1338;--pink:#FF4F93;--plum:#560B3C;--blush:#FFE3EF;--paper:#fff}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--navy);font:18px/1.55 Atkinson,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Grandstander,Atkinson,sans-serif;font-weight:800;line-height:1.06;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,7.4vw,92px);letter-spacing:-.025em}h2{font-size:clamp(32px,4.4vw,52px);letter-spacing:-.02em}h3{font-size:23px;line-height:1.2}
+p{margin:0;max-width:60ch}a{color:inherit;text-underline-offset:3px}img,video{display:block;max-width:100%}
+.in{max-width:1180px;margin:0 auto;padding-inline:20px}section{padding-block:clamp(60px,8vw,108px)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:8px}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;padding-block:14px}.nav a{font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.nav a:hover{text-decoration:underline}
+.logo{font:800 25px Grandstander,sans-serif!important;gap:10px;margin-inline-end:auto}.logo img{width:42px;height:42px;border-radius:10px}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:0 26px;border-radius:18px;background:var(--navy);color:#fff;font-weight:700;font-size:19px;text-decoration:none}.go:hover{background:#27305F}
+footer{background:var(--navy);color:#fff;padding-block:36px}footer .in{display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center}footer a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:520px){.nav{gap:0 16px}.nav a:not(.logo){font-size:16px}.nav .logo{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.top{background:var(--gold);overflow:clip}.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:48px;align-items:center;padding-block:28px 72px}
+.say{display:grid;gap:24px;justify-items:start}.say p{font-size:21px;max-width:34ch}
+.talk{display:grid;grid-template-columns:1fr 1.45fr 1fr;align-items:center}.talk video{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:22px;border:5px solid #fff;background:var(--navy)}
+.talk video:first-child{rotate:-6deg;translate:7% 7%}.talk video:nth-child(2){position:relative;z-index:1}.talk video:last-of-type{rotate:6deg;translate:-7% 7%}
+.hold{grid-column:1/-1;justify-self:center;margin-top:34px;min-height:44px;padding:0 18px;border:2px solid var(--navy);border-radius:14px;background:none;color:inherit;font:700 16px Atkinson,sans-serif;cursor:pointer}.hold:hover{background:rgba(255,255,255,.5)}
+.cards .in{display:grid;gap:44px}.intro{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;align-items:center}.row ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.row img{width:100%;height:auto;border-radius:18px}
+.how{background:var(--navy);color:#fff}.how .in{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:64px;align-items:center}
+.how ol{margin:36px 0 0;padding:0;list-style:none;display:grid;gap:26px;counter-reset:s}.how li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:18px}
+.how li::before{content:counter(s);width:52px;height:52px;border-radius:16px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font:800 26px/1 Grandstander,sans-serif;padding-top:4px}
+.phone{width:100%;height:auto;border-radius:40px;border:6px solid #3A4480}
+.pay .in{display:grid;gap:36px}.two{display:grid;grid-template-columns:2fr 3fr;border-radius:28px;overflow:hidden}.two>div{padding:34px;display:grid;gap:10px;align-content:start}
+.two .a{background:var(--blush);color:var(--plum)}.two .b{background:var(--pink);color:#2A0218}.two strong{font:800 clamp(56px,8vw,92px)/.9 Grandstander,sans-serif}
+.own{background:var(--blush);color:var(--plum)}.own .in{display:grid;gap:18px}.own p{font-size:21px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding-block:12px 48px}.how .in{grid-template-columns:minmax(0,1fr)}.phone{max-width:300px;margin:0 auto}.row{grid-template-columns:minmax(0,1fr);gap:14px}.row ul{gap:10px}}
+@media(max-width:600px){.row ul{grid-template-columns:repeat(4,42vw);overflow-x:auto;margin-inline:-20px;padding-inline:20px;scroll-snap-type:x proximity;scroll-padding-inline:20px}.row li{scroll-snap-align:start}.two{grid-template-columns:minmax(0,1fr)}.two>div{padding:26px}}
+</style>
+</head>
+<body>
+<header class="top"><nav class="in nav" aria-label="Main"><a class="logo" href="index.html"><img src="img/icon.png" alt="" width="42" height="42">Chirpiyo</a><a href="support/index.html">Support</a><a href="privacy/index.html">Privacy</a><a href="terms/index.html">Terms</a></nav>
+<div class="in hero"><div class="say"><h1>Send a card that talks.</h1>
+<p>Pick a card and record your message. A cartoon says it in your own voice, and you share it as a video.</p>
+<a class="go" href="https://apps.apple.com/us/app/id6785660952">Get Chirpiyo on the App Store</a></div>
+<div class="talk"><video src="img/talk-eid_moonrise.mp4" poster="img/talk-eid_moonrise.webp" width="540" height="720" muted loop playsinline preload="metadata" aria-label="A panda speaking on an Eid card"></video><video src="img/talk-birthday_big_cake.mp4" poster="img/talk-birthday_big_cake.webp" width="540" height="720" muted loop playsinline preload="metadata" aria-label="A unicorn speaking on a birthday card"></video><video src="img/talk-thanks_bouquet.mp4" poster="img/talk-thanks_bouquet.webp" width="540" height="720" muted loop playsinline preload="metadata" aria-label="An alien speaking on a thank-you card"></video><button class="hold" type="button" hidden>Pause the cards</button></div></div></header>
+<main>
+<section class="cards"><div class="in"><div class="intro"><h2>120 cards for four big occasions</h2><p>Thirty each for birthdays, Eid, weddings and thank-yous, with greetings in English, Urdu and Arabic.</p></div>
+<div class="row"><h3>Birthday</h3><ul tabindex="0" aria-label="Birthday cards"><li><img src="img/birthday_big_cake.webp" width="480" height="640" alt="Happy Birthday, with a cake and candles" loading="lazy"></li><li><img src="img/birthday_space.webp" width="480" height="640" alt="Happy Birthday, with a rocket and planets" loading="lazy"></li><li><img src="img/birthday_urdu_party.webp" width="480" height="640" alt="Birthday greeting in Urdu, with streamers" loading="lazy"></li><li><img src="img/birthday_jungle.webp" width="480" height="640" alt="Roar! Happy Birthday, in the jungle" loading="lazy"></li></ul></div>
+<div class="row"><h3>Eid</h3><ul tabindex="0" aria-label="Eid cards"><li><img src="img/eid_city_night.webp" width="480" height="640" alt="Eid Mubarak in Urdu, over a city at night" loading="lazy"></li><li><img src="img/eid_truck_art.webp" width="480" height="640" alt="Eid Mubarak in Urdu, with truck art" loading="lazy"></li><li><img src="img/eid_lantern_row.webp" width="480" height="640" alt="Eid Mubarak, with lanterns" loading="lazy"></li><li><img src="img/eid_eidi_time.webp" width="480" height="640" alt="Eidi time, with envelopes" loading="lazy"></li></ul></div>
+<div class="row"><h3>Wedding</h3><ul tabindex="0" aria-label="Wedding cards"><li><img src="img/wedding_marigold.webp" width="480" height="640" alt="Wedding greeting in Urdu, with marigolds" loading="lazy"></li><li><img src="img/wedding_rose_wreath.webp" width="480" height="640" alt="Happy Wedding, in a wreath of roses" loading="lazy"></li><li><img src="img/wedding_stage.webp" width="480" height="640" alt="Shaadi Mubarak, with stage curtains and flowers" loading="lazy"></li><li><img src="img/wedding_love_birds.webp" width="480" height="640" alt="Better together, with two birds" loading="lazy"></li></ul></div>
+<div class="row"><h3>Thank you</h3><ul tabindex="0" aria-label="Thank you cards"><li><img src="img/thanks_bouquet.webp" width="480" height="640" alt="Thank You, with a bouquet" loading="lazy"></li><li><img src="img/thanks_tea.webp" width="480" height="640" alt="Many thanks, in a teacup" loading="lazy"></li><li><img src="img/thanks_teacher.webp" width="480" height="640" alt="Thank you, teacher, on a blackboard" loading="lazy"></li><li><img src="img/thanks_paper_plane.webp" width="480" height="640" alt="Thanks a million, with a paper plane" loading="lazy"></li></ul></div>
+</div></section>
+<section class="how"><div class="in"><div><h2>Ready in four steps</h2><ol>
+<li><div><h3>Pick a card</h3><p>Then choose who speaks: bear, cat, robot, panda, fox, alien, unicorn or dino.</p></div></li>
+<li><div><h3>Say your message</h3><p>10 to 20 seconds is perfect. You can also add a recording you already have.</p></div></li>
+<li><div><h3>Watch it back</h3><p>Add a name or a short line if you like.</p></div></li>
+<li><div><h3>Share the video</h3><p>It comes out upright and full screen. Save it, or send it from the iPhone share menu.</p></div></li>
+</ol></div><img class="phone" src="img/make.webp" width="640" height="1391" alt="The recording screen: a birthday card, a row of cartoon speakers and a Start recording button" loading="lazy"></div></section>
+<section class="pay"><div class="in"><div class="intro"><h2>Free to use, with more to unlock</h2><p>Look at any locked card in full before you decide. Your App Store shows the price in your own currency.</p></div>
+<div class="two"><div class="a"><strong>40</strong><h3>cards are free</h3><p>Ten for each occasion, as often as you like. Free videos carry a small “Made with Chirpiyo” tag.</p></div>
+<div class="b"><strong>80</strong><h3>more come with the All Cards Pack</h3><p>You pay once, with no subscription. The pack also removes the tag from every video you make.</p></div></div></div></section>
+<section class="own"><div class="in"><h2>Your voice stays yours</h2><p>Cards are made on your iPhone or iPad. There is no account and there are no ads, and your recordings, face and videos are never sent to us.</p><p><a href="privacy/index.html">Read the privacy policy</a></p></div></section>
+</main>
+<script>
+(function(){var v=[].slice.call(document.querySelectorAll('.talk video')),b=document.querySelector('.hold'),on=false;
+function set(p){on=p;b.textContent=p?'Pause the cards':'Play the cards';v.forEach(function(x){if(p){var r=x.play();if(r)r.catch(function(){})}else x.pause()})}
+b.hidden=false;b.onclick=function(){set(!on)};set(!matchMedia('(prefers-reduced-motion: reduce)').matches)})();
+</script>
+<footer><div class="in"><strong class="logo">Chirpiyo</strong><a href="support/index.html">Support</a><a href="privacy/index.html">Privacy policy</a><a href="terms/index.html">Terms of use</a><a href="mailto:hi@abubakermajeed.com">hi@abubakermajeed.com</a></div></footer>
+</body>
+</html>
