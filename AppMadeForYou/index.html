@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://abubakermajeed.com/AppMadeForYou/">
+<title>App Made For You — Apps by Abubaker Majeed</title>
+<meta name="description" content="Small, focused apps for iPhone and Mac by Abubaker Majeed: hardware tools, file sharing, kids learning, talking photos and an AI camera.">
+<meta property="og:title" content="App Made For You — Apps by Abubaker Majeed">
+<meta property="og:description" content="Small, focused apps for iPhone and Mac. Find them all in one place.">
+<style>
+:root{
+  --bg:#0E0F12; --card:#171920; --line:#262933; --text:#F2F3F5; --muted:#A4A9B5;
+  --coral:#FF6B4A; --coral2:#FF9A6B;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(14,15,18,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+.mark{font-weight:800;font-size:15px;letter-spacing:1px}
+.mark span{background:var(--coral);color:#fff;padding:2px 6px;border-radius:6px;margin-left:1px}
+.nav a.btn{font-size:14px}
+.btn{display:inline-block;background:var(--coral);color:#fff;font-weight:600;padding:11px 20px;border-radius:999px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,107,74,.35)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.btn.ghost:hover{box-shadow:none;border-color:var(--coral)}
+.hero{padding:96px 0 56px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:560px;height:560px;background:radial-gradient(circle,rgba(255,107,74,.28),transparent 65%);filter:blur(10px);animation:float 9s ease-in-out infinite}
+@keyframes float{50%{transform:translate(-30px,24px)}}
+.eyebrow{color:var(--coral);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.04;margin:14px 0 18px;letter-spacing:-.02em;max-width:14ch}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--coral),var(--coral2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:19px;max-width:56ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+section{padding:56px 0}
+h2{font-size:30px;letter-spacing:-.01em;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:14px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(255,107,74,.55)}
+.top{display:flex;gap:14px;align-items:center}
+.card h3{font-size:19px;line-height:1.2}
+.tag{font-size:12px;color:var(--muted);margin-top:2px}
+.card p{color:var(--muted);font-size:15px;flex:1}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.get{font-size:14px;font-weight:600;background:var(--coral);color:#fff;padding:9px 16px;border-radius:999px}
+.get:hover{filter:brightness(1.08)}
+.soon{font-size:13px;font-weight:600;color:var(--coral);border:1px dashed var(--coral);padding:8px 14px;border-radius:999px}
+.badge{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:3px 10px;border-radius:999px}
+.band{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.band h2{margin:0 0 4px}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .hero::before{animation:none}.reveal{opacity:1;transform:none;transition:none}.card,.btn{transition:none}
+}
+.icon{position:relative;width:64px;height:64px;border-radius:15px;overflow:hidden;display:grid;place-items:center;font-weight:800;font-size:22px;color:#fff;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit;background:#222}
+.badge-as{display:inline-flex;align-items:center;gap:9px;background:#000;color:#fff;border:1px solid #A6A6A6;border-radius:10px;padding:7px 16px 7px 12px;transition:transform .2s,box-shadow .2s}
+.badge-as:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(255,255,255,.12)}
+.badge-as svg{width:26px;height:26px;fill:#fff;flex:none}
+.badge-as span{display:flex;flex-direction:column;line-height:1.05}
+.badge-as small{font-size:10px;letter-spacing:.02em}
+.badge-as b{font-size:19px;font-weight:600;letter-spacing:-.01em}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="https://abubakermajeed.com/" aria-label="Abubaker Majeed home">
+      <span class="mark">AB<span>M</span></span>
+      <span>Abubaker Majeed</span>
+    </a>
+    <a class="btn" href="mailto:hi@abubakermajeed.com?subject=App%20idea">Share an app idea</a>
+  </div>
+</header>
+
+<main>
+<div class="hero"><div class="wrap">
+<p class="eyebrow">App Made For You</p>
+<h1>Small apps. <em>Real needs.</em></h1>
+<p class="lead">Every app here starts with a simple question: what would make this one daily task easier? Tools for your devices, learning for kids, and creativity for everyone. All in one place.</p>
+<div class="cta"><a class="btn" href="#apps">Browse the apps</a><a class="btn ghost" href="mailto:hi@abubakermajeed.com?subject=App%20idea">Tell me what you need</a></div>
+</div></div>
+<section id="apps"><div class="wrap">
+<h2 class="reveal">Tools</h2><p class="sub reveal">Know your device. Share between devices.</p><div class="grid">
+<article class="card reveal"><div class="top"><div class="icon" style="background:linear-gradient(135deg,#3B82F6,#1E40AF)"><span>H+</span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/2d/be/ce2dbecc-f285-dc38-1d75-08836e0c740c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="Hardware++ app icon" width="64" height="64" loading="lazy" onerror="this.remove()"></div><div><h3>Hardware++</h3><div class="tag">iPhone and iPad</div></div></div><p>A complete hardware health check for your iPhone or iPad in minutes.</p><div class="row"><a class="badge-as" href="https://apps.apple.com/us/app/hardware/id6775846992" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div></article>
+<article class="card reveal"><div class="top"><div class="icon" style="background:linear-gradient(135deg,#14B8A6,#0F766E)"><span>DH</span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/d4/0f/2ad40f17-7645-46d4-56d5-e48beb1ac6b6/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png" alt="Device Hardware Pro app icon" width="64" height="64" loading="lazy" onerror="this.remove()"></div><div><h3>Device Hardware Pro</h3><div class="tag">Mac</div></div></div><p>A complete hardware health check for your Mac, in a clean desktop app.</p><div class="row"><a class="badge-as" href="https://apps.apple.com/us/app/device-hardware-pro/id6778990868" aria-label="Download on the Mac App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>Mac App Store</b></span></a></div></article>
+<article class="card reveal"><div class="top"><div class="icon" style="background:linear-gradient(135deg,#8B5CF6,#5B21B6)"><span>AM</span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/c6/2c/5fc62c45-1c3f-4e35-e034-01d7b98e6f50/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="AirMesh app icon" width="64" height="64" loading="lazy" onerror="this.remove()"></div><div><h3>AirMesh</h3><div class="tag">iPhone and Mac</div></div></div><p>Move files, music and your voice between your devices instantly. No cloud, no cables, no accounts.</p><div class="row"><a class="badge-as" href="https://apps.apple.com/us/app/airmesh/id1440418791" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div></article>
+</div>
+<h2 class="reveal" style="margin-top:56px">Creative</h2><p class="sub reveal">Make photos and pictures do more.</p><div class="grid">
+<article class="card reveal"><div class="top"><div class="icon" style="background:linear-gradient(135deg,#EC4899,#9D174D)"><span>AV</span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/5a/07/165a078d-74c6-52a0-3d40-eae2315d9e2f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="Avatar Studio: Talking Photo app icon" width="64" height="64" loading="lazy" onerror="this.remove()"></div><div><h3>Avatar Studio: Talking Photo</h3><div class="tag">iPhone</div></div></div><p>Turn your voice into a talking cartoon avatar, or make your own selfie speak.</p><div class="row"><a class="badge-as" href="https://apps.apple.com/us/app/avatar-studio-talking-photo/id6785660952" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div></article>
+<article class="card reveal"><div class="top"><div class="icon" style="background:linear-gradient(135deg,#FF6B4A,#C2410C)"><span>LM</span></div><div><h3>LensMind: AI Camera</h3><div class="tag">iPhone</div></div></div><p>A multi-lens camera with a built-in shot coach that guides you to a better photo.</p><div class="row"><span class="soon">Coming soon to the App Store</span></div></article>
+</div>
+<h2 class="reveal" style="margin-top:56px">Kids learning</h2><p class="sub reveal">Tracing games that help little hands learn.</p><div class="grid">
+<article class="card reveal"><div class="top"><div class="icon" style="background:linear-gradient(135deg,#F59E0B,#B45309)"><span>Aa</span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/dd/5d/92dd5d2a-c562-954f-5c7a-b97478fb4f77/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="Trace & Learn ABC app icon" width="64" height="64" loading="lazy" onerror="this.remove()"></div><div><h3>Trace &amp; Learn ABC</h3><div class="tag">iPhone and iPad</div></div></div><p>Trace letters and learn the alphabet through play.</p><div class="row"><a class="badge-as" href="https://apps.apple.com/us/app/trace-learn-abc/id6779331845" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div></article>
+<article class="card reveal"><div class="top"><div class="icon" style="background:linear-gradient(135deg,#22C55E,#15803D)"><span>123</span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/8e/4a/058e4a75-6928-b4e2-a0c5-5202c28a4a54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="Trace & Learn Numbers app icon" width="64" height="64" loading="lazy" onerror="this.remove()"></div><div><h3>Trace &amp; Learn Numbers</h3><div class="tag">iPhone and iPad</div></div></div><p>Helps children ages 2 to 6 recognise and write numbers by tracing with a finger.</p><div class="row"><a class="badge-as" href="https://apps.apple.com/us/app/trace-and-learn-numbers/id6779409899" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div></article>
+<article class="card reveal"><div class="top"><div class="icon" style="background:linear-gradient(135deg,#06B6D4,#0E7490)"><span>&#9650;</span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/0f/b1/fd0fb115-7408-e3d5-1aaf-ef5054a194fa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="Trace & Learn Shapes app icon" width="64" height="64" loading="lazy" onerror="this.remove()"></div><div><h3>Trace &amp; Learn Shapes</h3><div class="tag">iPhone and iPad</div></div></div><p>A gentle, hands-on shapes and colouring app for ages 2 to 6.</p><div class="row"><a class="badge-as" href="https://apps.apple.com/us/app/trace-and-learn-shapes/id6779743275" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div></article>
+</div>
+</div></section>
+<section>
+  <div class="wrap">
+    <div class="band reveal">
+      <div>
+        <h2>Have an app idea?</h2>
+        <p class="sub" style="margin:0">Tell me the problem you want solved. If it is a good fit, it may become the next app here.</p>
+      </div>
+      <a class="btn" href="mailto:hi@abubakermajeed.com?subject=App%20idea">hi@abubakermajeed.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="y">2026</span> Abubaker Majeed. Audit. Build. Measure.</span>
+    <a href="https://abubakermajeed.com/">abubakermajeed.com</a>
+  </div>
+</footer>
+
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, {threshold:.12});
+  els.forEach(function(e,i){ e.style.transitionDelay = (i%3)*80+'ms'; io.observe(e); });
+})();
+</script>
+</body>
+</html>
